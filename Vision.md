@@ -14,7 +14,7 @@ A `pip install OurAwesomePipeline` installs everything needed on a fresh machine
 
 
 # Working on a new Quicklook Algorithm
-A `pip install OurAwesomePipeline` installs everything needed on a fresh machine. I work on a new idea to compute quick-look images for small image regions, from visibilities. For my experiments, I want to use certain parts of the pipeline:
+I work on a new idea to compute quick-look images for small image regions, from visibilities. A `pip install OurAwesomePipeline` installs everything needed on a fresh machine. For my experiments, I want to use certain parts of the pipeline:
 ```
 uv = vis.generate(testsets.skymodels.SDC2small)
 calibrated_uv = calibrate(uv)
@@ -25,4 +25,12 @@ quickLookAlgorithm = myOwnQuickLookAlgorithm(calibrated_uv, ...)
 region1ql = imaging.create(quickLookAlgorithm)
 
 imaging.compare(region1clean, region1ql)
+```
+
+# Working on a ML galaxy morphological classification
+A `pip install OurAwesomePipeline` installs everything needed on my CSCS account. I can easily create a lot of training & ground truth data for my project containing galaxies, their type, and a small cutout:
+```
+galaxies = []
+for g in testsets.skymodels.SDC2large.galaxies
+    galaxies.append((g.id, g.galaxyClass, imaging.quicklook(g, 40, 40)))
 ```
