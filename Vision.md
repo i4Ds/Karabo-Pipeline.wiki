@@ -27,8 +27,8 @@ region1ql = imaging.create(quickLookAlgorithm)
 imaging.compare(region1clean, region1ql)
 ```
 
-# Working on a ML galaxy morphological classification
-A `pip install OurAwesomePipeline` installs everything needed on my CSCS account. I can easily create a lot of training & ground truth data for my project containing galaxies, their type, and a small cutout:
+# Working on a morphological classification model
+A `pip install OurAwesomePipeline` installs everything needed on my CSCS account. I can easily create a lot of training & ground truth data for my classification project with galaxies, their type, and a small cutout:
 ```
 galaxies = []
 for g in testsets.skymodels.SDC2large.galaxies
