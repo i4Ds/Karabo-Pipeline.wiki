@@ -9,3 +9,17 @@ To work on my own imaging algorithm, I can just replace the sample "backprojecti
 
 # Integration of the Science Data Challenge 2 (SDC2) as test set
 A `pip install OurAwesomePipeline` installs everything needed on a fresh machine. In the `test-sets` folder of the project, the `readme.md` contains step-by-step instructions how to add new test data. I copy the `new-test-set.py` to `sdc2.py`, and implement the required functionality. For this, I preprocess the dataset, and upload the results to a publicly available folder on the CSCS infrastructure. Next, I implement code that downloads the data from the public folder and stores it locally. This is very easy, because most required functions are already implemented in the framework. By writing 3 lines of code, I tell the framework, how this data can be used as sky model. Similarly, I implement a functions which makes the known sources in the SDC2 data set available. The framework will use these two pieces in imaging and source detection benchmarks. Finally, I hook up the SDC2 challenge in `test-sets.py`. I add some new unit tests to the project, to make sure that the new data source works as intended. I create a pull request, which is accepted after 2-3 days. From this point forward, everybody can test source finding algorithms and imaging algorithms with the SDC2 data set.
+
+
+# Working on a GAN
+A `pip install OurAwesomePipeline` installs everything needed on a fresh machine. I work on a new idea to compute quick-look images for small image regions, from visibilities. For my experiments, I want to use certain parts of the pipeline:
+```
+uv = vis.generate(testsets.skymodels.SDC2small)
+image = imaging.clean(uv, lat=(-10,-9), long=(12,13), resolution=0.001)
+region1gt = imaging.crop((100,100,200,200))
+
+outputFromMyOwnAlgorithm = ...
+region1moa = imaging.create(outputFromMyOwnAlgorithm)
+
+imaging.compare(region1gt, region1moa)
+```
