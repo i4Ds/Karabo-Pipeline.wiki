@@ -54,7 +54,7 @@ Use the code anywhere with karabo now. On a different machine only with karabo i
 
 ```python
 
-my_script = Karabo.contaiener.get("my_code")
+my_script = Karabo.container.get("my_code")
 result = my_script.run(ms,2) # simply use the defined interface like it was a normal python function
 
 ```
