@@ -7,8 +7,8 @@ Author of this document is Luis Fernando Machado Poletti Valle. It was provided 
 ## Links for references 
 (BEWARE! RASCIL also has older documentation and gitlab repos that are still found via a Google search. Use the following links to make sure you’re reading the latest docs.):
 
-* [RASCIL Gitlab:](https://gitlab.com/ska-telescope/external/rascil-main)
-* [RASCIL Documentation:](https://developer.skao.int/projects/rascil/en/latest/index.html)
+* RASCIL Gitlab: [https://gitlab.com/ska-telescope/external/rascil-main](https://gitlab.com/ska-telescope/external/rascil-main)
+* RASCIL Documentation: [https://developer.skao.int/projects/rascil/en/latest/index.html](https://developer.skao.int/projects/rascil/en/latest/index.html)
 
 ## Non-coding Tasks
 Continue writing Karabo paper (Ask Simon Felix for access if cannot open link): https://www.overleaf.com/project/65ce1b3ab582a25fea50cf70
