@@ -49,5 +49,6 @@ Include functionality into Telescope class for plotting antenna/dish configurati
 
 ## New Features: Long Term
 
-Support full stokes throughout Karabo code (there are a few #TODO comments indicating places where this support will need to be added, but note these are not exhaustive).
-Add functionality for RASCIL to write visibilities as Measurement Sets. Use the following API: https://developer.skao.int/projects/ska-sdp-datamodels/en/latest/api/ska_sdp_datamodels.visibility.export_visibility_to_ms.html#ska_sdp_datamodels.visibility.export_visibility_to_ms
+* Support full stokes throughout Karabo code (there are a few #TODO comments indicating places where this support will need to be added, but note these are not exhaustive).
+* Add functionality for RASCIL to write visibilities as Measurement Sets. Use the following API: https://developer.skao.int/projects/ska-sdp-datamodels/en/latest/api/ska_sdp_datamodels.visibility.export_visibility_to_ms.html#ska_sdp_datamodels.visibility.export_visibility_to_ms
+* Include effects of ionosphere into simulations. These effects on image quality may be small according to Devin Crichton (ETHZ). Nevertheless, they can have some influence if the sun is very active. An ionosphere model can demand a lot of computing resources and slow down the simulation to a high degree. It is thus important to think about this feature carefully. One could think of providing 2 pre-calculated files. One for a quite sun and one for an active sun. 
