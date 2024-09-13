@@ -41,11 +41,11 @@ Use RASCIL Main GPU functions in Karabo. There have been issues with their GPU-e
 Enable Dask into RASCIL functionality (SkyModel, InterferometerSimulation, maybe Imager?)
 
 ## New Features: Short Term
-Add support for RASCIL to produce visibilities via the image route, instead of via the SkyComponents + DFT route. This may be useful when handling e.g. extended emission / diffuse emission fields.
+* Add support for RASCIL to produce visibilities via the image route, instead of via the SkyComponents + DFT route. This may be useful when handling e.g. extended emission / diffuse emission fields.
 
-Include functionality into Visibility class for plotting visibilities with OSKAR and RASCIL. Note that the visibility data has different column orders and meanings from OSKAR vs. RASCIL.
+* Include functionality into Visibility class for plotting visibilities with OSKAR and RASCIL. Note that the visibility data has different column orders and meanings from OSKAR vs. RASCIL.
 
-Include functionality into Telescope class for plotting antenna/dish configurations using OSKAR and RASCIL
+* Include functionality into Telescope class for plotting antenna/dish configurations using OSKAR and RASCIL
 
 ## New Features: Long Term
 
