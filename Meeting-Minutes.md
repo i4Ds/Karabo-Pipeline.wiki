@@ -1,6 +1,50 @@
 # Karabo Dev meetings
 
-Minutes here: https://docs.google.com/document/d/1znMJ3rxyZtVrJrRd2pjCHlTlvsW8wFDTR-1bZyParSw/edit#heading=h.m6xmc97jwzcc 
+## 17/10
+Present: Michel, Lukas, Pascal, Andreas, Delberin, Rohini
+
+### Minutes
+* Lukas - meeting with OSKAR/RASCIL devs
+* Andreas - Jennifer chat this week, HI science would require HPC infra so might be a good idea to deploy to Alps
+* Michel - Followup discussion after OSKAR/RASCIL meeting needed. AA layout integration complete (all SKA LOW and MID layouts), to be merged.
+* Delberin: python version upgrade nearly complete, 2 packages outstanding
+Async update 
+* Simon and Rohit making progress on the paper 🎉
+
+### Actions
+* RJ: Followup meeting from OSKAR/RASCIL discussion for Karabo roadmap impact
+
+## 10/10
+Present: Michel, Lukas, Pascal, Simon
+
+### Minutes
+* Michel PR #620 merged
+* Michel suspects RASCIL interferometry doesn’t work anymore (#626). Weird issue, needs to be looked at.
+* Simon worked on paper
+* Should we automatically convert .vis to MS when required? Might take a lot of time & space.
+* We should show user feedback for long running tasks.
+
+### Actions
+SF: Create issue for automatic conversions of visibility formats (#627)
+SF: User Feedback for long running tasks. (#)
+
+## 03/10
+Meeting was cancelled due to a lot of absences and no need for a meeting among the people who were available.
+
+## 26/09 ‘All-hands’ dev meeting
+
+Present: Michel, Lukas, Simon, Vincenzo, Andreas, Delberin, Pascal, Rohini
+
+Agenda/minutes
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-0a82ffad-7fff-9d1e-215b-f8c2de09c6d4"><div dir="ltr" style="margin-left:-35.25pt;" align="left">
+Time | Item | Discussion | Actions
+-- | -- | -- | --
+14.00 | Roundtable updates |   |  
+14.15 | MilestonesClose out milestones? (other than icebox)Make milestone for v1.0 - What should go into this? | https://github.com/i4Ds/Karabo-Pipeline/milestones We should close out 0.23 and 0.24 milestones. Check issues dont get deleted when they are removed for a milestone.V1.0MP: how strict would we be with breaking changes with v1.0 and beyondSF: Want to send a message that this software is usableLG: should define the public api, even if breaking changes come in v1.0+ with an API review for public APIsOther things for v1.0 AW: should running on CSCS infra (alps) be linked to this?RJ: link to python version?Probably no to bothSF: focusing more on PR angle when thinking about which issues should be resolved for v1.0SF: would be good to get a test science user to run Karabo, go over documentation and give feedbackJan 2025 might be okay (SF: probably not later than this) | RJ: accept pending invite!API review (public/private) (issue 609)Find test science user to run Karabo, go over documentation and give feedbackRJ: Create v1.0 milestoneAll: add issues to this milestone to be reviewed in future dev meeting
+14.30 | LabelsWhat do we mean by prio-low/med/highDoes it imply things getting into the next release?Can we use them to identify good-first-issues? | SF: Originally prio-high were meant to be the to-do list, prio-med is next steps, and prio low is similar to iceboxLG: need some ownership/responsiblity for labels and relabeling as neededLG: add a work-in-progress label to indicate work that has been picked upMP: rename prios to must/should/could haveLG: some way to group larger topics spanning multiple issues/releases(milestones could work but not ideal) | Remove proj-pinochio and proj-sdc3 labelsrename prios to must/should/could have
+14.45 | Dev meeting formatSuggestions here welcome!Roundtable updates, identify items for longer discussion as a meet after Going around based on issues wasn’t the best approach in the pastwork to make Karabo more accessible, visible, etc that doesn’t entail PRs to the repoMinutes on the wiki, note actions? Separate user feedback/use case meetings as we need them? | MP: Look at new issues made in the last week and look at labels |  
+
+</div></b>
 
 # User/Stakeholder meetings
 
