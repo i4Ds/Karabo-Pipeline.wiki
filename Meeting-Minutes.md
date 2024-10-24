@@ -24,7 +24,7 @@ Present: Lukas (LG), Simon (SF), Andreas (AW)
 
 
 ## 17/10
-Present: Michel, Lukas, Pascal, Andreas, Delberin, Rohini
+Present: Michel (MP), Lukas (LG), Pascal (PH), Andreas (AW), Delberin (DA), Rohini (RJ)
 
 ### Minutes
 * Lukas - meeting with OSKAR/RASCIL devs
