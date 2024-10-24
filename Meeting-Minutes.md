@@ -1,5 +1,23 @@
 # Karabo Dev meetings
 
+## 24/10
+Present: Lukas (LG), Simon (SF), Andreas (AW)
+
+### Minutes
+1. Delberin is still stuck with the compiling error related to the everybeam package.
+2. How should we handle user requests? Would be cool if we could respond to them. But we still suffer from a lack of human resources.
+3. How to go on after OSKAR/RASCIL meeting was not discussed. Maybe bring it up in next Dev meeting?
+4. Working on the Karabo paper ongoing. Simon finished another chapter.  
+
+
+### Actions
+1. Simon - will have a look at the error and discuss ideas with Delberin.
+1. No immediate actions
+1. Schedule update for next Karabo Dev meeting. AW will ask MP for presentation.
+1. No immediate actions.
+ 
+
+
 ## 17/10
 Present: Michel, Lukas, Pascal, Andreas, Delberin, Rohini
 
