@@ -1,5 +1,33 @@
 # Karabo Dev meetings
 
+## 31/10
+Present: Lukas (LG), Simon (SF), Andreas (AW), Michel (MP), Rohini (RJ)
+
+### Agenda
+* Roundtable update
+* Followup discussion after OSKAR/RASCIL meeting
+
+### Minutes
+#### Roundtable update
+1. MP finishing up Karabo run, run went well, just took a while. Visibility data (1.5 TB for this run) doubles in size after cleaning the image, due to wsclean implementation, needs further investigation. Okay for now, but a problem as datasets get larger. Not able to create full image cubes, issue created (https://github.com/i4Ds/Karabo-Pipeline/issues/624). SF: Dask could be an option to consider.
+2. Simon and Rohit continuing work on the paper. 
+3. Delberin and Simon in touch about compilation issues.
+4. AW worked on telescope discrepancy issue wrt OSKAR and RASCIL. Working on this, still a shift of 0.1 degree present, sometimes with a telescope center shift. MP: source telescope configurations might be different so this could be a source of discrepancy.
+
+#### Followup discussion after OSKAR/RASCIL meeting
+Recap of the few important points 
+- originally OSKAR thought for SKA-LOW sims, development progress is limited, no concrete long term roadmap but things are implemented/fixed based on need. Recommendation to not use vis file format, just use MS. (vis to dump to disk but that's about it)
+- RASCIL is python based (thus slow), started as a PoC, but then evolved accidentally to be used for sims. RASCIL-main retirement happening soon and migration of core functionality to SDP packages. no new simulation functionality planned.
+
+Discussion
+- non-exhaustive list of affected issues: https://github.com/i4Ds/Karabo-Pipeline/issues/626, https://github.com/i4Ds/Karabo-Pipeline/issues/625, https://github.com/i4Ds/Karabo-Pipeline/issues/623, https://github.com/i4Ds/Karabo-Pipeline/issues/622
+- SF: some users are relying on rascil/oskar imaging functionality due to need for certain beam shapes. maybe we are not the best placed to say whether to keep/remove.
+- RJ: Users? Rohit, ETHZ (Michele), some at UniZurich, EPFL?
+- SF: Having multiple data format support would help in expanding formats in the future
+- (no strong opinions for keeping/dropping vis support)
+- Compile list of questions for known users à la user survey?
+- RJ: integrate casa simulations as a backend?
+
 ## 24/10
 Present: Lukas (LG), Simon (SF), Andreas (AW)
 
