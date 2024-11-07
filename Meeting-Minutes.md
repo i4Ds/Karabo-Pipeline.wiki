@@ -1,5 +1,18 @@
 # Karabo Dev meetings
 
+## 07/11
+Present: Lukas (LG), Simon (SF), Andreas (AW), Michel (MP), Delberin (DA), Rohini (RJ)
+
+
+### Minutes
+#### Roundtable updates
+- Andreas: changes to the telescope class (due to discrepancy between OSKAR/RASCIL usage). For ex, baselines returned should now be the same irrespective of backend used. waiting on CI pipelines to clear. and review of course
+- Simon: First pass of paper complete, to be discussed with Rohit. Publication location not decided yet. Contributors welcome!
+- Lukas: CI is failing since yesterday due to some breaking change elsewhere from some dependency. Availability is low in the coming 2 weeks so need someone to look into this. (starting point can be going back to last successful run in github actions and the diff of dependency resolution since then)
+- Michel - data ingestion SRCNet side ongoing (related PR open, waiting for review)
+- Delberin - discussing with Simon, currently working on wsclean compatibility
+- Rohini - work in progress to define the SRCNet work plan, including for Karabo
+
 ## 31/10
 Present: Lukas (LG), Simon (SF), Andreas (AW), Michel (MP), Rohini (RJ)
 
