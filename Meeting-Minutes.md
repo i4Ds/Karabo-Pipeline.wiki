@@ -1,5 +1,21 @@
 # Karabo Dev meetings
 
+## 21/11
+Present: Lukas (LG), Andreas (AW), Michel (MP), Rohini (RJ)
+
+### Minutes
+#### Roundtable updates
+- Andreas: working on Telescope Class, discussions ongoing in [PR](https://github.com/i4Ds/Karabo-Pipeline/pull/631).
+- Michel: Working on wrap-up from Karabo runs for SRCNet, small PR incoming. Workflow streamlining to generate data, ingest metadata, have it be discoverable. Discovery possible via SCS (simple cone search) or a TAP client + ADQL.
+- Lukas: PR review, supporting others. Delberin working on upgraded python support, assuming happy path should be in soon, perhaps not for next release.
+- Monthly release should include new AA layouts, Telescope class PR, maybe data ingestion scripts
+- Rohini: Not a lot of obvious Karabo work in SRCNet for PI25. Some data ingestion could be continued. We could work on adding noise to Karabo data, but need science user input.
+  - Lukas: Adding MSv4 could be an option. But might be too soon, unsure how metadata will be handled.  
+  - Michel: Could do noise addition, if it can get prioritised. Or Karabo run + data ingestion to test the SRCNodes.
+  - Rohini: Could be added to test campaign preparation ticket
+(Not too much to update on the paper atm)
+
+
 ## 07/11
 Present: Lukas (LG), Simon (SF), Andreas (AW), Michel (MP), Delberin (DA), Rohini (RJ)
 
