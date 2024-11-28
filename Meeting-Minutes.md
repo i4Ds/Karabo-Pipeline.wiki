@@ -1,5 +1,17 @@
 # Karabo Dev meetings
 
+## 28/11
+Present: Lukas (LG), Michel (MP), Rohini (RJ)
+
+### Minutes
+#### Roundtable updates
+- Lukas: some comments on Andreas' PR about TelescopeClass, but changes should make it into this month's release
+- Lukas (on behalf of Delberin): Discussion about some issues with wsclean and everybeam, resolution can be patch old versions or build new versions of both? Have gone for the second option which is hopefully backwards compatible. RASCIL has some issues, probably a few weeks to get through the last bits and to get to python 3.10
+- Michel: Updated PI24 run scripts have been merged, relevant docs done and demo WIP, should be wrapped in PI24
+- Lukas: Note Daint decommissioning EoY, esp if we need to do more dataset generation, where will it happen? Eiger or Alps?
+  - Rohini: Maybe ingesting visibility data is an option, or using Karabo dataset generation as a way to validate Alps delivery
+- Exploring MSv4 data ingestion wrt SRCNet (it may not be as hierarchical as MSv2)
+
 ## 21/11
 Present: Lukas (LG), Andreas (AW), Michel (MP), Rohini (RJ)
 
