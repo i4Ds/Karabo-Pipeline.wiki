@@ -1,5 +1,17 @@
 # Karabo Dev meetings
 
+## 09/01/25
+Asynch: Andreas (AW), Delberin (DA)
+
+### Minutes
+Andreas:
+- Added new ALMA cycles for upcoming slots in 2025. 
+- WiP: Adding RFI simulations into Karabo. Reached out to Chris Finlay. He's the author of [tabascal package](https://github.com/chrisfinlay/tabascal). Will have a chat about how to proceed.
+Delberin:
+- Finished first draft of Karabo dev build in Feedstock for Python3.10. Needs some wrap-up before merging into main and do prod-builds. Python3.11 ATM not possible because of RASCIL 1.0.0. Need to upgrade RASCIL version first before going to 3.11+.
+- WiP: Create Karabo wheel with Python3.10 deps.
+
+
 ## 28/11
 Present: Lukas (LG), Michel (MP), Rohini (RJ)
 
