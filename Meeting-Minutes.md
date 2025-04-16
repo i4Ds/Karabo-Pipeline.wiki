@@ -1,5 +1,31 @@
 # Karabo Dev meetings
 
+## 14/04/25 
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
+
+minutes: AW
+
+### Minutes
+- Kick off meeting with new participants. Welcome to Emmanuel and Massimo from HES-SO!
+- RJ shows Karabo mid term roadmap Link to miro board is here: https://miro.com/app/board/uXjVICV_wqU=/
+  - Development will focus on 3 categories: Functionality improvements, operational improvements, bugs & maintenance
+- LG reports that shift to Python 3.10 is almost done. Shift to 3.11 is postponed. There are some breaking changes to deal with.
+- Efforts towards running Karabo on Gornergrat. There will be no direct access to cluster like on ordinary CSCS infrastructre.
+- Dev Null and RS are working on data ingestion and data processing
+- Dev Null is testing SPACK which should give ARM support
+- Karabo version 1.0 release still an option. Need thoroughful API testing first.
+- AW is joining forces with Chris Finlay (now EPFL) on RFI integration.
+  - Presentation planned @ Swiss SKA Day in Winterthur
+- HES-SO ready to start working on Karabo.
+  - Getting familiar with software.
+  - Massimo will be developer.
+
+### Actions
+No immediate actions defined
+
+***
+
+
 ## 09/01/25
 Asynch: Andreas (AW), Delberin (DA)
 
@@ -12,6 +38,7 @@ Delberin:
 - Finished first draft of Karabo dev build in Feedstock for Python3.10. Needs some wrap-up before merging into main and do prod-builds. Python3.11 ATM not possible because of RASCIL 1.0.0. Need to upgrade RASCIL version first before going to 3.11+.
 - WiP: Create Karabo wheel with Python3.10 deps.
 
+***
 
 ## 28/11
 Present: Lukas (LG), Michel (MP), Rohini (RJ)
@@ -24,6 +51,9 @@ Present: Lukas (LG), Michel (MP), Rohini (RJ)
 - Lukas: Note Daint decommissioning EoY, esp if we need to do more dataset generation, where will it happen? Eiger or Alps?
   - Rohini: Maybe ingesting visibility data is an option, or using Karabo dataset generation as a way to validate Alps delivery
 - Exploring MSv4 data ingestion wrt SRCNet (it may not be as hierarchical as MSv2)
+
+
+***
 
 ## 21/11
 Present: Lukas (LG), Andreas (AW), Michel (MP), Rohini (RJ)
@@ -40,6 +70,9 @@ Present: Lukas (LG), Andreas (AW), Michel (MP), Rohini (RJ)
   - Rohini: Could be added to test campaign preparation ticket
 (Not too much to update on the paper atm)
 
+
+
+***
 
 ## 07/11
 Present: Lukas (LG), Simon (SF), Andreas (AW), Michel (MP), Delberin (DA), Rohini (RJ)
@@ -101,9 +134,7 @@ Present: Lukas (LG), Simon (SF), Andreas (AW)
 1. Schedule update for next Karabo Dev meeting. AW will ask MP for presentation.
 1. No immediate actions.
  
-
-
-
+***
 
 ## 17/10
 Present: Michel (MP), Lukas (LG), Pascal (PH), Andreas (AW), Delberin (DA), Rohini (RJ)
@@ -119,7 +150,8 @@ Async update
 ### Actions
 * RJ: Followup meeting from OSKAR/RASCIL discussion for Karabo roadmap impact
 
-## 10/10
+*** 
+## 10/10/2024
 Present: Michel, Lukas, Pascal, Simon
 
 ### Minutes
@@ -133,8 +165,12 @@ Present: Michel, Lukas, Pascal, Simon
 SF: Create issue for automatic conversions of visibility formats (#627)
 SF: User Feedback for long running tasks. (#)
 
+***
+
 ## 03/10
 Meeting was cancelled due to a lot of absences and no need for a meeting among the people who were available.
+
+***
 
 ## 26/09 ‘All-hands’ dev meeting
 
@@ -150,6 +186,8 @@ Time | Item | Discussion | Actions
 14.45 | Dev meeting formatSuggestions here welcome!Roundtable updates, identify items for longer discussion as a meet after Going around based on issues wasn’t the best approach in the pastwork to make Karabo more accessible, visible, etc that doesn’t entail PRs to the repoMinutes on the wiki, note actions? Separate user feedback/use case meetings as we need them? | MP: Look at new issues made in the last week and look at labels |  
 
 </div></b>
+
+*** 
 
 # User/Stakeholder meetings
 
