@@ -1,6 +1,6 @@
 # Karabo Dev meetings
 
-## 14/04/25 
+## 16/04/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
 
 minutes: AW
