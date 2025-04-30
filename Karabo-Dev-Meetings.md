@@ -1,6 +1,6 @@
 # Meeting Minutes 2025
 
-## 16/04/25 
+## 30/04/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
 
 minutes: AW
