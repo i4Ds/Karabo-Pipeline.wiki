@@ -6,6 +6,16 @@ present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massim
 minutes: AW
 
 ### Minutes
+- 
+### Actions
+
+*** 
+## 16/04/25 
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
+
+minutes: AW
+
+### Minutes
 - Kick off meeting with new participants. Welcome to Emmanuel and Massimo from HES-SO!
 - RJ shows Karabo mid term roadmap Link to miro board is here: https://miro.com/app/board/uXjVICV_wqU=/
   - Development will focus on 3 categories: Functionality improvements, operational improvements, bugs & maintenance
