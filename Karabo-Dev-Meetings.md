@@ -11,7 +11,8 @@ minutes: AW
 - HES-SO plans to add data set of SDC 3 to the Karabo data sets
 - DA finished upgrading to Python 3.10. Runs locally, it's not yet production ready. He is about to build a Docker image.
   - Python 3.11 is more work to do, needs some major dependency updates
-- RJ/DN were working on SRCNet related topics 
+- RJ/DN were working on SRCNet related topics
+- There is now a password for the Miro board. Ask RJ for it if you need writing access. 
 - AW in contact with Chris, wants to learn more about tabascal
   - Karabo runs on EPFL's Kuma cluster. But there is no support for GPU if OSKAR dirty imager is userd.
  
