@@ -1,14 +1,25 @@
 # Meeting Minutes 2025
 
 ## 30/04/25 
-present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Deleberin (DA), Andreas (AW)
 
 minutes: AW
 
 ### Minutes
-- 
+- MS could install Karabo and run some of the examples successfully.
+  - He will use our workshop provided on Renkulab in order to present Karabo
+- HES-SO plans to add data set of SDC 3 to the Karabo data sets
+- DA finished upgrading to Python 3.10. Runs locally, it's not yet production ready. He is about to build a Docker image.
+  - Python 3.11 is more work to do, needs some major dependency updates
+- RJ/DN were working on SRCNet related topics 
+- AW in contact with Chris, wants to learn more about tabascal
+  - Karabo runs on EPFL's Kuma cluster. But there is no support for GPU if OSKAR dirty imager is userd.
+ 
 ### Actions
--
+- In mid-term we should address updating to 3.11
+- Also mid-term: update SDP toosl (we're still on 0.1.3)
+- AW: will have a look at OSKAR issue
+- Contact casacore team if the supply a ARM version (AW)
 
 *** 
 ## 16/04/25 
