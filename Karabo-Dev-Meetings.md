@@ -1,4 +1,4 @@
-# Karabo Dev meetings
+# Meeting Minutes 2025
 
 ## 16/04/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massimo, (MS), Andreas (AW)
@@ -39,6 +39,7 @@ Delberin:
 - WiP: Create Karabo wheel with Python3.10 deps.
 
 ***
+# Meeting Minutes 2024
 
 ## 28/11
 Present: Lukas (LG), Michel (MP), Rohini (RJ)
