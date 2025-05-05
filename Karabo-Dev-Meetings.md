@@ -20,7 +20,7 @@ minutes: AW
 - In mid-term we should address updating to 3.11
 - Also mid-term: update SDP toosl (we're still on 0.1.3)
 - AW: will have a look at OSKAR issue
-- Contact casacore team if the supply a ARM version (AW)
+- Contact casacore team if they supply a ARM version (AW)
 
 *** 
 ## 16/04/25 
