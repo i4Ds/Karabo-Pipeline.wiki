@@ -19,7 +19,7 @@ minutes: AW
 ***
 
 ## 30/04/25 
-present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Deleberin (DA), Andreas (AW)
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Delberin (DA), Andreas (AW)
 
 minutes: AW
 
