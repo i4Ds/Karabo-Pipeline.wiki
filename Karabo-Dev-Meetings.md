@@ -1,5 +1,23 @@
 # Meeting Minutes 2025
 
+## 14/05/25 
+present:
+
+minutes: AW
+
+### Minutes
+- AW contacted casacore team if they supply a ARM version. There's an answer from Peter Williams:
+> I'm not aware of anyone else with specific plans to add ARM64 support. But, conda-forge is all about contributions from the user community, and there is a lot of automation to support these kinds of changes! In particular, I think that to make this happen we "just" need to add casacore to the "arch rebuild" list of packages via a PR analogous to this example:
+> conda-forge/conda-forge-pinning-feedstock#7358
+> See also this brief knowledgebase item. Once casacore is added to the rebuild list, I believe the migrator will start filing PRs to add ARM64 builds as needed. Some of these might then need some work to actually get them building correctly, but the migrator can at least take care of the mechanical aspects of adding new build arches.
+
+
+### Actions
+- AW: Figure out what Peter's answer means for Karabo
+
+
+***
+
 ## 30/04/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Deleberin (DA), Andreas (AW)
 
