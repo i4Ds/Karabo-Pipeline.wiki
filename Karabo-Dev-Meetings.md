@@ -48,7 +48,7 @@ minutes: AW
  
 ### Actions
 - In mid-term we should address updating to 3.11
-- Also mid-term: update SDP toosl (we're still on 0.1.3)
+- Also mid-term: update SDP tools (we're still on 0.1.3)
 - AW: will have a look at OSKAR issue
 - Contact casacore team if they supply a ARM version (AW)
 
@@ -60,7 +60,7 @@ minutes: AW
 
 ### Minutes
 - Kick off meeting with new participants. Welcome to Emmanuel and Massimo from HES-SO!
-- RJ shows Karabo mid term roadmap Link to miro board is here: https://miro.com/app/board/uXjVICV_wqU=/
+- RJ shows Karabo mid term roadmap. Link to miro board is here: https://miro.com/app/board/uXjVICV_wqU=/
   - Development will focus on 3 categories: Functionality improvements, operational improvements, bugs & maintenance
 - LG reports that shift to Python 3.10 is almost done. Shift to 3.11 is postponed. There are some breaking changes to deal with.
 - Efforts towards running Karabo on Gornergrat. There will be no direct access to cluster like on ordinary CSCS infrastructre.
