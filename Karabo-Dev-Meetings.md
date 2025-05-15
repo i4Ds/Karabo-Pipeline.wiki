@@ -1,13 +1,23 @@
 # Meeting Minutes 2025
 
 ## 14/05/25 
-present:
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
 minutes: AW
 
 ### Minutes
-- AW: We have access to new CSCS infrastructre with ARM architecture. We will use the account to build ARM Karabo.
-- AW contacted casacore team if they supply a ARM version. There's an answer from Peter Williams:
+**Workshop tabascal**
+
+We're happy to welcome Chris Finlay to the Karabo Dev team. He gives an introduction to his tabascal software. A brainstorming session will be planned to see how to integrate its functionality into Karabo. AW and CF will participate. Ideas shall be shared and discussed with the dev team.
+
+**Roundtable discussion**
+
+- RJ: There was a serious outage of Gornergrat. The reason is yet unknown. CSCS helps recover the computing infrastructure.
+- LG: Is working on a Karabo version which runs on Gornergrat.
+- AW:
+   - We have access to new CSCS infrastructre with ARM architecture. We will use the account to test the Karabo ARM version.
+   - Is running benchmarks on Euler. Goal is to compare CPU vs. GPU performance as requested for paper.
+   - contacted casacore team if they supply a ARM version. There's an answer from Peter Williams:
 > I'm not aware of anyone else with specific plans to add ARM64 support. But, conda-forge is all about contributions from the user community, and there is a lot of automation to support these kinds of changes! In particular, I think that to make this happen we "just" need to add casacore to the "arch rebuild" list of packages via a PR analogous to this example:
 > conda-forge/conda-forge-pinning-feedstock#7358
 > See also this brief knowledgebase item. Once casacore is added to the rebuild list, I believe the migrator will start filing PRs to add ARM64 builds as needed. Some of these might then need some work to actually get them building correctly, but the migrator can at least take care of the mechanical aspects of adding new build arches.
@@ -15,6 +25,7 @@ minutes: AW
 
 ### Actions
 - AW: Figure out what Peter's answer means for Karabo
+- AW and CF: Agree on date for brainstorming session
 
 
 ***
