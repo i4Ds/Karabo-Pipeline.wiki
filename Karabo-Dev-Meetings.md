@@ -1,5 +1,22 @@
 # Meeting Minutes 2025
 
+## 28/05/25 
+present:
+
+minutes: AW
+
+### Minutes
+**Roundtable discussion**
+
+- AW: Jennifer (ETHZ) was able to fix issue #606 (Dirty images are scaled differently). This is an important part towards fixing issue 626 (RASCIL simulation leads to black dirty images #626).
+- AW: Karabo benchmark finished on Euler. The results show that using GPU speeds up calculations by a factor of 3. This holds for calculations with different frequency channels. The result are to be published in the review of the paper. 
+
+### Actions
+- 
+
+
+***
+
 ## 14/05/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
