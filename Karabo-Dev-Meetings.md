@@ -7,7 +7,12 @@ minutes: AW
 
 ### Minutes
 **Roundtable discussion**
-
+- RS: Reviewing the referees comments. May propose a project to develop in Karabo
+- DA: Could build a container with Karabo and Python 3.10. The container can be download.
+  - There is also a Conda package. Currently, there are 3 version on conda-forge
+  - 
+- CF: There are Docker containers running tabascal. There also container on ARM on CSCS.
+- LG: OPen Pull request regaring workflowo on Gornergrat.
 - AW: Jennifer (ETHZ) was able to fix issue #606 (Dirty images are scaled differently). This is an important part towards fixing issue 626 (RASCIL simulation leads to black dirty images #626).
 - AW: Karabo benchmark finished on Euler. The results show that using GPU speeds up calculations by a factor of 3. This holds for calculations with different frequency channels. The result are to be published in the review of the paper. 
 
@@ -30,7 +35,9 @@ We're happy to welcome Chris Finlay to the Karabo Dev team. He gives an introduc
 **Roundtable discussion**
 
 - RJ: There was a serious outage of Gornergrat. The reason is yet unknown. CSCS helps recover the computing infrastructure.
-- LG: Is working on a Karabo version which runs on Gornergrat.
+- LG: Is working on a Karabo version which runs on Gornergrat. Pascal will review it
+  - Did also some bugfixing and updating the docu
+- RJ: PI planning up to come next week
 - AW:
    - We have access to new CSCS infrastructre with ARM architecture. We will use the account to test the Karabo ARM version.
    - Is running benchmarks on Euler. Goal is to compare CPU vs. GPU performance as requested for paper.
