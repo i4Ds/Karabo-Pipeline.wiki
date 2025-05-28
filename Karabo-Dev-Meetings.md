@@ -7,17 +7,20 @@ minutes: AW
 
 ### Minutes
 **Roundtable discussion**
-- RS: Reviewing the referees comments. May propose a project to develop in Karabo
-- DA: Could build a container with Karabo and Python 3.10. The container can be download.
+- RS: Reviewing the referees comments and submitting paper update.
+  - May propose a project which involves more development in Karabo
+- DA: Could build a container with Karabo and Python 3.10. The container can be downloaded. Needs testing.
   - There is also a Conda package. Currently, there are 3 version on conda-forge
-  - 
 - CF: There are Docker containers running tabascal. There also container on ARM on CSCS.
-- LG: OPen Pull request regaring workflowo on Gornergrat.
+- LG: Is working on a Karabo version which runs on Gornergrat. Pascal will review it.
+  - Did also do some bug fixing and updating the docu
+- RJ: PI planning is up to come next week.
 - AW: Jennifer (ETHZ) was able to fix issue #606 (Dirty images are scaled differently). This is an important part towards fixing issue 626 (RASCIL simulation leads to black dirty images #626).
 - AW: Karabo benchmark finished on Euler. The results show that using GPU speeds up calculations by a factor of 3. This holds for calculations with different frequency channels. The result are to be published in the review of the paper. 
 
 ### Actions
-- 
+- Talk to Delberin regarding the 3 Karabo package version.
+- Brainstroming with Chris regarding tabascal. Scheduled for June 11
 
 
 ***
@@ -35,13 +38,11 @@ We're happy to welcome Chris Finlay to the Karabo Dev team. He gives an introduc
 **Roundtable discussion**
 
 - RJ: There was a serious outage of Gornergrat. The reason is yet unknown. CSCS helps recover the computing infrastructure.
-- LG: Is working on a Karabo version which runs on Gornergrat. Pascal will review it
-  - Did also some bugfixing and updating the docu
-- RJ: PI planning up to come next week
 - AW:
    - We have access to new CSCS infrastructre with ARM architecture. We will use the account to test the Karabo ARM version.
    - Is running benchmarks on Euler. Goal is to compare CPU vs. GPU performance as requested for paper.
    - contacted casacore team if they supply a ARM version. There's an answer from Peter Williams:
+
 > I'm not aware of anyone else with specific plans to add ARM64 support. But, conda-forge is all about contributions from the user community, and there is a lot of automation to support these kinds of changes! In particular, I think that to make this happen we "just" need to add casacore to the "arch rebuild" list of packages via a PR analogous to this example:
 > conda-forge/conda-forge-pinning-feedstock#7358
 > See also this brief knowledgebase item. Once casacore is added to the rebuild list, I believe the migrator will start filing PRs to add ARM64 builds as needed. Some of these might then need some work to actually get them building correctly, but the migrator can at least take care of the mechanical aspects of adding new build arches.
