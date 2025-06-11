@@ -1,7 +1,7 @@
 # Meeting Minutes 2025
 
 ## 11/06/25 
-present:
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW) and Dev Null (DN)
 
 minutes: AW
 
@@ -106,7 +106,7 @@ minutes: AW
 - LG reports that shift to Python 3.10 is almost done. Shift to 3.11 is postponed. There are some breaking changes to deal with.
 - Efforts towards running Karabo on Gornergrat. There will be no direct access to cluster like on ordinary CSCS infrastructre.
 - Dev Null and RS are working on data ingestion and data processing
-- Dev Null is testing SPACK which should give ARM support
+- Dev Null are testing SPACK which should give ARM support
 - Karabo version 1.0 release still an option. Need thoroughful API testing first.
 - AW is joining forces with Chris Finlay (now EPFL) on RFI integration.
   - Presentation planned @ Swiss SKA Day in Winterthur
