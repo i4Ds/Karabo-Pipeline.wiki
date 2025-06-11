@@ -7,7 +7,7 @@ minutes: AW
 
 ### Minutes
 
-We welcome Dev Null. They're visiting us before travelling to Goerlitz.
+We welcome Dev Null. They're visiting us before attending the SKAO Science Meeting in Goerlitz.
 
 **Roundtable discussion**
 - AW: working on solving the problem of diverging timestamps in RASCIL and OSKAR visibilities. They are due to the fact that RASCIL sets the observation automatically time to the next (not nearest) date when the hour angle of the phase center is 0. This can lead to difference in timestamp up to almost 24 hours.
