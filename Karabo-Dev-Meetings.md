@@ -1,7 +1,7 @@
 # Meeting Minutes 2025
 
 ## 11/06/25 
-present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW) and Dev Null (DN)
+present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Rohit (RS), Andreas (AW) and Dev Null (DN)
 
 minutes: AW
 
@@ -10,11 +10,24 @@ minutes: AW
 We welcome Dev Null. They're visiting us before attending the SKAO Science Meeting in Goerlitz.
 
 **Roundtable discussion**
+- MS: Needs some task to start. First test on infrastructre
+- ES:
+- RJ: Has PI meeting last week. Got new backlog for 3 months
+- RS: Will present some work done based on Karabo
+- DA: Got issues from some pytest. Could solve it now.
+- LG: Waits for open PR to be reviewed.
+- CF: HAvinfg a meeting with AW regarding RFI integration into Karabo
+- AC: --
+- DN: Investigates switching from conda to SPACK. First tests are very promising. Will give lighter images and ARM support.
 - AW: working on solving the problem of diverging timestamps in RASCIL and OSKAR visibilities. They are due to the fact that RASCIL sets the observation automatically time to the next (not nearest) date when the hour angle of the phase center is 0. This can lead to difference in timestamp up to almost 24 hours.
-
+- AW: 
 
 **Holiday absences**
 - AW from July 8 to August 3
+
+### Actions
+- Review backlog in order to indetify tasks for MS
+- PH: Review PR from Lukas
 
 
 ## 28/05/25 
