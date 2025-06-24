@@ -1,5 +1,25 @@
 # Meeting Minutes 2025
 
+## 15/06/25 
+present: 
+
+minutes: AW
+
+### Minutes
+
+
+
+**Roundtable discussion**
+- Status of actions:
+   - Review backlog in order to identify tasks for MS
+   - PH: Review PR from Lukas
+
+**Holiday absences**
+- AW from July 8 to August 3
+
+### Actions
+
+
 ## 11/06/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Rohit (RS), André (AC), Andreas (AW) and Dev Null (DN)
 
