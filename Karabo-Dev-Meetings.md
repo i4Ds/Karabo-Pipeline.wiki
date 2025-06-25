@@ -1,7 +1,7 @@
 # Meeting Minutes 2025
 
 ## 25/06/25 
-present: 
+present: Rohini (RJ), Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
 minutes: AW
 
@@ -14,7 +14,7 @@ minutes: AW
 - CF: separated simulation code from tabascal into new repo'tabsim'. This is the code which we need for Karabo.
 - MS: Not ready yet to include SDC3 data. Will work on RASCL to ska-sdp transition.
 - AW: 
-    - Solved probelm with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's owe to how RASCIL works. We'll add an information to the user.
+    - Solved problem with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's how RASCIL works. We'll add an information to the user.
     - Had meeting with CF. Is about to connect Karabo to tabascal.
     - Updated the Karabo installation on Renkulab to latest 0.33.2. Added example on how to use beam shapes.
 
