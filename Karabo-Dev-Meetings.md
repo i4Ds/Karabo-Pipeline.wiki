@@ -20,7 +20,7 @@ minutes: AW
 - AW from July 8 to August 3
 
 ### Actions
-
+- AW: Do we have a Karabo version running Python 3.10 that can be installed via conda?
 
 ## 11/06/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Rohit (RS), André (AC), Andreas (AW) and Dev Null (DN)
