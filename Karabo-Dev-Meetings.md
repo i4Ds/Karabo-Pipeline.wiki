@@ -1,18 +1,18 @@
 # Meeting Minutes 2025
 
-## 15/06/25 
+## 25/06/25 
 present: 
 
 minutes: AW
 
 ### Minutes
 
-
-
 **Roundtable discussion**
 - Status of actions:
    - Review backlog in order to identify tasks for MS
    - PH: Review PR from Lukas
+- AW: Solved probelm with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's owe to how RASCIL works. We'll add an information to the user.
+- AW: Had meeting with CF. Is about to connect Karabo to tabascal.
 
 **Holiday absences**
 - AW from July 8 to August 3
