@@ -13,9 +13,10 @@ minutes: AW
    - PH: Review PR from Lukas --> was merged
 - CF: separated simulation code from tabascal into new repo'tabsim'. This is the code which we need for Karabo.
 - MS: Not ready yet to include SDC3 data. Will work on RASCL to ska-sdp transition.
-- AW: Solved probelm with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's owe to how RASCIL works. We'll add an information to the user.
-- AW: Had meeting with CF. Is about to connect Karabo to tabascal.
-- AW: Updated the Karabo installation on Renkulab to latest 0.33.2. Added example on how to use beam shapes.
+- AW: 
+    - Solved probelm with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's owe to how RASCIL works. We'll add an information to the user.
+    - Had meeting with CF. Is about to connect Karabo to tabascal.
+    - Updated the Karabo installation on Renkulab to latest 0.33.2. Added example on how to use beam shapes.
 
 **Holiday absences**
 - AW from July 8 to August 3
