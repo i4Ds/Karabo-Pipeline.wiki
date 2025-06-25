@@ -9,8 +9,10 @@ minutes: AW
 
 **Roundtable discussion**
 - Status of actions:
-   - Review backlog in order to identify tasks for MS
-   - PH: Review PR from Lukas
+   - Review backlog in order to identify tasks for MS --> will have a look at RASCIL to ska-sdp transition
+   - PH: Review PR from Lukas --> was merged
+- CF: separated simulation code from tabascal into new repo'tabsim'. This is the code which we need for Karabo.
+- MS: Not ready yet to include SDC3 data. Will work on RASCL to ska-sdp transition.
 - AW: Solved probelm with timestamps in RASCIL and OSKAR visibilities. Cannot fully get rid of differences because that's owe to how RASCIL works. We'll add an information to the user.
 - AW: Had meeting with CF. Is about to connect Karabo to tabascal.
 
