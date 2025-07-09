@@ -1,5 +1,20 @@
 # Meeting Minutes 2025
 
+## 09/07/25 
+present: Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Pascal (PH), Dev (DN)
+
+minutes: LG
+
+### Minutes
+
+**Roundtable discussion**
+- DN: Python 3.10 WiP. Docker has old conda version, will be updated.
+- MS: Upgrade ska-sdp-*: WiP
+      Held meeting with SDC3: Ideas for Karabo, documented but bring it up at a later point
+- PH: CronJob now doesn't cause issues anymore
+- CF: Tabascal: Together with Andreas, created a class for RFI-signal, which collects infos for telescope, etc which does create a config-file to run Tabascal. Made some adaptions to run in Python 3.9, but 3.10 coming soon!
+      Organizing a session at swiss SKA-days. Maybe get form to SKACH how they use Karabo, who does use it. Survey to get user-base of Karabo. Go trough results on ska-days.
+
 ## 25/06/25 
 present: Rohini (RJ), Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
