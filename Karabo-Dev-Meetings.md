@@ -1,5 +1,20 @@
 # Meeting Minutes 2025
 
+## 23/07/25
+present: Lukas (LG), Emmanuel (ES), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ)
+(MS on holiday)
+
+minutes: RJ
+
+**Roundtable discussion**
+- LG + PH: Focused on field test activities, not much to report
+- DN: python3.10 PR is ready for review! RJ to poke DA, else LH will take a look https://github.com/i4Ds/Karabo-Pipeline/pull/653 
+      DN needs CSCS access (for some MWA data processing on CSCS not directly related to Karabo) but also for testing ARM compatibility eventually, this might be via access to Michele's project on CSCS
+- CF: automating the satellite frequency selection to avoid user interaction.
+- ES: Working with the SDC3a/b team. There was lots of simulated data generated and this has garnered a lot of international interest. Looking into how/where this can be stored and hosted to give collaborators access to this ~10 TB of data. public access but anon access not required acknowledging FAIR data principles. In conversation with Victor. 
+      RJ: possibly could be hosted on object storage at CSCS.
+- RJ: Note Swiss SKA days submission deadline this week, please consider submitting Karabo/other abstracts.
+
 ## 09/07/25 
 present: Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Pascal (PH), Dev (DN)
 
