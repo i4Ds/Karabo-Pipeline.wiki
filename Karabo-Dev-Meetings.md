@@ -1,5 +1,19 @@
 # Meeting Minutes 2025
 
+## 06/08/25
+present: Lukas (LG), Emmanuel (ES), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ), Andreas (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+? Status of PR #653 (https://github.com/i4Ds/Karabo-Pipeline/pull/653)
+
+? Workshop / presentation at Swiss SKA days
+
+?
+ 
+
 ## 23/07/25
 present: Lukas (LG), Emmanuel (ES), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ)
 (MS on holiday)
