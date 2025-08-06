@@ -1,18 +1,18 @@
 # Meeting Minutes 2025
 
 ## 06/08/25
-present: Lukas (LG), Emmanuel (ES), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ), Andreas (AW)
+present: Lukas (LG), Massimo (MS), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ), Andreas (AW)
 
 minutes: AW
 
 **Roundtable discussion**
-
-? Status of PR #653 (https://github.com/i4Ds/Karabo-Pipeline/pull/653)
-
-? Workshop / presentation at Swiss SKA days
-
-?
- 
+- PH: nothing to report
+- MS: Started with the simulation part. Replacing the backend for the visibilities
+- DN: Python 3.10 version Feedback on PR. One issue: outdated docker imager with old conda-build version. We don't need this image anymore.
+- CF: NOthing new, subimtted talk and workshop for SKA days. Putting together a poll regarding the use of Karabo
+- RJ: Also presetning a SRC workshop. Hosting SDC data: it is possible to host can be hotstes on CSCS object storage
+- LG: Reading and managing PR
+- AW: Finishing class for RFI integration
 
 ## 23/07/25
 present: Lukas (LG), Emmanuel (ES), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ)
