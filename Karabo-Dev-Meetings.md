@@ -1,5 +1,18 @@
 # Meeting Minutes 2025
 
+## 20/08/25
+present: Lukas (LG), Emmanuel(ES), Chris (CF), Rohini (RJ), Andreas (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+- ES: Work on data storage started and is ongoing. 
+- CF: Poll is ready for SKACH days. Any input is welcome. Will be sent out to SKACH mailing list.
+- RJ: No input related to Karabo
+- LG: Did another release. Needs to fix CI pipeline. Quota on Conda Forge exceeded. We either need to switch to a paid version or need to delete older versions.
+- AW: Setting up demo for RFI integration. Struggling with compatibility issues.
+
+
 ## 06/08/25
 present: Lukas (LG), Massimo (MS), Chris (CF), Pascal (PH), Dev (DN), Rohini (RJ), Andreas (AW)
 
