@@ -1,17 +1,22 @@
 # Meeting Minutes 2025
 
 ## 03/09/25
-present: Lukas (LG), Emmanuel(ES), Chris (CF), Rohini (RJ), Andreas (AW)
+present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), Andreas (AW)
 
 minutes: AW
 
 **Roundtable discussion**
-- AW: Working on RFI integration together with Chris.
-- CF: Summary of poll?
-- LG: Quota on Conda Forge?
+- AW: Working on RFI integration together with Chris. But was busy with ESA project.
+- DN: Wanted to demonstrate KArabo at their EoR group. Did not really work. Visibilities look ok, but dirty images from WSClean don't.
+- CF: Chris gives short update / summary of the poll done at Swiss SKA Days. There was feedback from 11 participants. Most of them state that an easy access to visibilities would be beneficial.
+- LG:
+  - The service on CSCS was decommisioned. The data needs to be migrated to S3. A ticket was filed. Need then to rewrite the code in Karabo.
+  - Quota on Conda Forge is solved. LG removed some of the unused stuff.
+  - Will have meeting with Delberin. He will continue to work on Karabo. 
 
 Actions:
-- None
+- Need to rewrite the download class to work with S3 -> LG
+- Need to update to Python 3.11, Numpy 2 and Cuda 2
 
 ## 20/08/25
 present: Lukas (LG), Emmanuel(ES), Chris (CF), Rohini (RJ), Andreas (AW)
