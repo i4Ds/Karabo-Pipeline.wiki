@@ -6,15 +6,16 @@ present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), Andrea
 minutes: AW
 
 **Roundtable discussion**
+- CF: Chris gives short update/summary of the poll done at Swiss SKA Days. There was feedback from 11 participants. Most of them state that an easy access to visibilities would be beneficial.
 - AW: Working on RFI integration together with Chris. But was busy with ESA project.
-- DN: Wanted to demonstrate KArabo at their EoR group. Did not really work. Visibilities look ok, but dirty images from WSClean don't.
-- CF: Chris gives short update / summary of the poll done at Swiss SKA Days. There was feedback from 11 participants. Most of them state that an easy access to visibilities would be beneficial.
+- DN: Wanted to demonstrate Karabo at their EoR group. Did not really work. Visibilities look ok, but dirty images from WSClean don't.
 - LG:
-  - The service on CSCS was decommisioned. The data needs to be migrated to S3. A ticket was filed. Need then to rewrite the code in Karabo.
-  - Quota on Conda Forge is solved. LG removed some of the unused stuff.
+  - The service on CSCS was decommissioned. The data needs to be migrated to S3. A ticket was opened. Need then to rewrite the code in Karabo.
+  - Quota issue on Conda Forge is solved. LG removed some of the unused stuff.
   - Will have meeting with Delberin. He will continue to work on Karabo. 
 
 Actions:
+- DN connect to CF regarding the dirty images
 - Need to rewrite the download class to work with S3 -> LG
 - Need to update to Python 3.11, Numpy 2 and Cuda 2
 
