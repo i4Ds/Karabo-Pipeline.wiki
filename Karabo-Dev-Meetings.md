@@ -1,5 +1,18 @@
 # Meeting Minutes 2025
 
+## 03/09/25
+present: Lukas (LG), Emmanuel(ES), Chris (CF), Rohini (RJ), Andreas (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+- AW: Working on RFI integration together with Chris.
+- CF: Summary of poll?
+- LG: Quota on Conda Forge?
+
+Actions:
+- None
+
 ## 20/08/25
 present: Lukas (LG), Emmanuel(ES), Chris (CF), Rohini (RJ), Andreas (AW)
 
