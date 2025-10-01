@@ -1,5 +1,24 @@
 # Meeting Minutes 2025
 
+## 01/10/25
+present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA)
+apologies: Andreas, Massimo, Emmanuel
+
+minutes: RJ
+
+**Roundtable discussion**
+- CF: conversations with AW ongoing, documentation about new functionality ongoing
+- LG: CSCS object storage being used, but more object storage issues emerged with failing CIs. These were fixed but few other small issues related to versioneer. Release pending. 
+- DA: Numpy version upgrade to 2+, updating CUDA version 12.0+. Looking into Github Actions
+- DN: Spack support can help alleviate this. Note RASCIL support doesn't exist for Numpy 2+ and is no longer supported. https://artefact.skao.int/#browse/browse:pypi-all:rascil%2F2.1.0%2Frascil-2.1.0-py3-none-any.whl
+
+https://github.com/d3v-null/Karabo-Pipeline/tree/karabo-jupyter-docker Note spack-overlay directory.
+Demo in 2 weeks with notes on Conda vs spack, comparing runtimes, etc. 
+LG: We should drop py3.9 support as soon as we have py3.10.
+- DN: https://www.docker.com/d3vnull0/sp5505:latest New container image, launches a jupyter session, testers welcome. One failing test, https://github.com/d3v-null/Karabo-Pipeline/blob/2c89f178ab4bdd00b526d6f7ef8e3c50df5f6d39/sp5505.Dockerfile#L624  
+Bluebild and its tests missing atm. 
+- AC: NSF submission which mentions Karabo, might result in more resources for development.
+
 ## 03/09/25
 present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), Andreas (AW)
 
