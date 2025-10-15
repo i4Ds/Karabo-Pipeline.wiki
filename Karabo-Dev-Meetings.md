@@ -96,8 +96,6 @@ present: Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Pascal (PH), Dev (
 
 minutes: LG
 
-### Minutes
-
 **Roundtable discussion**
 - DN: Python 3.10 WiP. Docker has old conda version, will be updated.
 - MS: Upgrade ska-sdp-*: WiP
@@ -110,8 +108,6 @@ minutes: LG
 present: Rohini (RJ), Lukas (LG), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
 minutes: AW
-
-### Minutes
 
 **Roundtable discussion**
 - Status of actions:
@@ -127,15 +123,13 @@ minutes: AW
 **Holiday absences**
 - AW from July 8 to August 3
 
-### Actions
+**Actions**
 - AW: Do we have a Karabo version running Python 3.10 that can be installed via conda?
 
 ## 11/06/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Rohit (RS), André (AC), Andreas (AW) and Dev Null (DN)
 
 minutes: AW
-
-### Minutes
 
 We welcome Dev Null. They're visiting us before attending the SKAO Science Meeting in Goerlitz.
 
@@ -152,7 +146,7 @@ We welcome Dev Null. They're visiting us before attending the SKAO Science Meeti
 **Holiday absences**
 - AW from July 8 to August 3
 
-### Actions
+**Actions**
 - Review backlog in order to identify tasks for MS
 - PH: Review PR from Lukas
 
@@ -162,7 +156,6 @@ present:
 
 minutes: AW
 
-### Minutes
 **Roundtable discussion**
 - RS: Reviewing the referees comments and submitting paper update.
   - May propose a project which involves more development in Karabo
@@ -175,19 +168,16 @@ minutes: AW
 - AW: Jennifer (ETHZ) was able to fix issue #606 (Dirty images are scaled differently). This is an important part towards fixing issue 626 (RASCIL simulation leads to black dirty images #626).
 - AW: Karabo benchmark finished on Euler. The results show that using GPU speeds up calculations by a factor of 3. This holds for calculations with different frequency channels. The result are to be published in the review of the paper. 
 
-### Actions
+**Actions**
 - Talk to Delberin regarding the 3 Karabo package version.
 - Brainstroming with Chris regarding tabascal. Scheduled for June 11
 
-
-***
 
 ## 14/05/25 
 present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Chris (CF), Andreas (AW)
 
 minutes: AW
 
-### Minutes
 **Workshop tabascal**
 
 We're happy to welcome Chris Finlay to the Karabo Dev team. He gives an introduction to his tabascal software. A brainstorming session will be planned to see how to integrate its functionality into Karabo. AW and CF will participate. Ideas shall be shared and discussed with the dev team.
@@ -205,7 +195,7 @@ We're happy to welcome Chris Finlay to the Karabo Dev team. He gives an introduc
 > See also this brief knowledgebase item. Once casacore is added to the rebuild list, I believe the migrator will start filing PRs to add ARM64 builds as needed. Some of these might then need some work to actually get them building correctly, but the migrator can at least take care of the mechanical aspects of adding new build arches.
 
 
-### Actions
+**Actions**
 - AW: Figure out what Peter's answer means for Karabo
 - AW and CF: Agree on date for brainstorming session
 
@@ -217,7 +207,8 @@ present: Rohini (RJ), Lukas (LG), Pascal (PH), Emmanuel (ES), Massimo (MS), Delb
 
 minutes: AW
 
-### Minutes
+**Roundtable discussion**
+
 - MS could install Karabo and run some of the examples successfully.
   - He will use our workshop provided on Renkulab in order to present Karabo
 - HES-SO plans to add data set of SDC 3 to the Karabo data sets
@@ -228,7 +219,7 @@ minutes: AW
 - AW in contact with Chris, wants to learn more about tabascal
   - Karabo runs on EPFL's Kuma cluster. But there is no support for GPU if OSKAR dirty imager is userd.
  
-### Actions
+**Actions**
 - In mid-term we should address updating to 3.11
 - Also mid-term: update SDP tools (we're still on 0.1.3)
 - AW: will have a look at OSKAR issue
@@ -240,7 +231,8 @@ present: Rohini (RJ), Lukas (LG), Pascal (PH), Rohit (RS), Emmanuel (ES), Massim
 
 minutes: AW
 
-### Minutes
+**Roundtable discussion**
+
 - Kick off meeting with new participants. Welcome to Emmanuel and Massimo from HES-SO!
 - RJ shows Karabo mid term roadmap. Link to miro board is here: https://miro.com/app/board/uXjVICV_wqU=/
   - Development will focus on 3 categories: Functionality improvements, operational improvements, bugs & maintenance
@@ -255,7 +247,7 @@ minutes: AW
   - Getting familiar with software.
   - Massimo will be developer.
 
-### Actions
+**Actions**
 No immediate actions defined
 
 ***
@@ -264,7 +256,7 @@ No immediate actions defined
 ## 09/01/25
 Asynch: Andreas (AW), Delberin (DA)
 
-### Minutes
+**Roundtable discussion**
 Andreas:
 - Added new ALMA cycles for upcoming slots in 2025. 
 - WiP: Adding RFI simulations into Karabo. Reached out to Chris Finlay. He's the author of [tabascal package](https://github.com/chrisfinlay/tabascal). Will have a chat about how to proceed.
@@ -279,8 +271,7 @@ Delberin:
 ## 28/11
 Present: Lukas (LG), Michel (MP), Rohini (RJ)
 
-### Minutes
-#### Roundtable updates
+**Roundtable discussion**
 - Lukas: some comments on Andreas' PR about TelescopeClass, but changes should make it into this month's release
 - Lukas (on behalf of Delberin): Discussion about some issues with wsclean and everybeam, resolution can be patch old versions or build new versions of both? Have gone for the second option which is hopefully backwards compatible. RASCIL has some issues, probably a few weeks to get through the last bits and to get to python 3.10
 - Michel: Updated PI24 run scripts have been merged, relevant docs done and demo WIP, should be wrapped in PI24
@@ -294,8 +285,8 @@ Present: Lukas (LG), Michel (MP), Rohini (RJ)
 ## 21/11
 Present: Lukas (LG), Andreas (AW), Michel (MP), Rohini (RJ)
 
-### Minutes
-#### Roundtable updates
+**Roundtable discussion**
+
 - Andreas: working on Telescope Class, discussions ongoing in [PR](https://github.com/i4Ds/Karabo-Pipeline/pull/631).
 - Michel: Working on wrap-up from Karabo runs for SRCNet, small PR incoming. Workflow streamlining to generate data, ingest metadata, have it be discoverable. Discovery possible via SCS (simple cone search) or a TAP client + ADQL.
 - Lukas: PR review, supporting others. Delberin working on upgraded python support, assuming happy path should be in soon, perhaps not for next release.
