@@ -1,5 +1,15 @@
 # Meeting Minutes 2025
 
+## 14/10/25
+present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
+
+minutes: AW
+
+**Roundtable discussion**
+- AW: Karabo is used on the Euler-Cluster at ETHZ. It's a student project with scope HI simulations.
+- AW: CI pipeline fixed. It's unknown what caused the pipeline to fail. The script to update the citation file is deactivated. It messed up the hash for the tag, because it finishes before everython is built.
+
+
 ## 01/10/25
 present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA)
 apologies: Andreas, Massimo, Emmanuel
