@@ -7,7 +7,10 @@ minutes: AW
 
 **Roundtable discussion**
 - AW: Karabo is used on the Euler-Cluster at ETHZ. It's a student project with scope HI simulations.
-- AW: CI pipeline fixed. It's unknown what caused the pipeline to fail. The script to update the citation file is deactivated. It messed up the hash for the tag, because it finishes before everython is built.
+- AW: CI pipeline fixed. It's unknown what caused the pipeline to fail. The script to update the citation file is deactivated. It messed up the hash for the tag, because it finishes before everython is built..
+- DN: Has a container running ARM version. Has no GPU support yet. DN is also working with the beam code and they do some test runs.
+- MS: Started on the transition from RASCIL to sdp package. Seems doable.
+- CF: Runs tests on CSCS with Dev's container.
 
 
 ## 01/10/25
