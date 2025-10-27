@@ -10,9 +10,6 @@ Author of this document is Luis Fernando Machado Poletti Valle. It was provided 
 * RASCIL Gitlab: [https://gitlab.com/ska-telescope/external/rascil-main](https://gitlab.com/ska-telescope/external/rascil-main)
 * RASCIL Documentation: [https://developer.skao.int/projects/rascil/en/latest/index.html](https://developer.skao.int/projects/rascil/en/latest/index.html)
 
-## Non-coding Tasks
-Continue writing Karabo paper (Ask Simon Felix for access if cannot open link): https://www.overleaf.com/project/65ce1b3ab582a25fea50cf70
-
 ## Debugging / Robustness Checks
 
 Investigate differences between backends within LineEmission ipynb notebook. Tips: differences may be due to different defaults for handling some of the following: (if these terms are not clear, ask for help on their definitions and where in the code they can be found):
