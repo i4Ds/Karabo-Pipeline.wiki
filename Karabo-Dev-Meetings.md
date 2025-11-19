@@ -1,5 +1,15 @@
 # Meeting Minutes 2025
 
+
+## 19/11/25
+present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
+
+minutes: AW
+
+**Roundtable discussion**
+- AW: Automated tests don't work. AW is taking care of this.
+- 
+
 ## 15/10/25
 present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
 
