@@ -24,8 +24,15 @@ minutes: ES
     - RJ: Should more tests be added to catch such issues?  
     - DN: Cause unknown; more experimentation needed before adding tests
 - LG: Minor update: some compatibility issues with NumPy updates; progress ongoing.
-
-
+- HG: 
+   - Asks, what do we do for winter meeting?
+     - RJ: Would be good to present something, but difficult to decide what. We should discuss this with AW for the topics.  
+   - Regarding funding & task allocation: Need to coordinate next steps with new reallocated funding (after refused projects). Discuss HES-SO contributions. Can there be any SRC tasks?  
+     - RJ: Possible allocation to Karabo; SRC work organized under SRCnet global, FHNW tasks already defined.  
+   - HES-SO will have additional engineer in January. Tasks to be discussed
+      - RJ: Carolyn should be included in planning. Start coordination via email.  
+   - Is Kubernetes expertise still needed?  
+     - RJ: Yes.
 
 
 ## 15/10/25
