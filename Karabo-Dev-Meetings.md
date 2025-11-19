@@ -2,13 +2,31 @@
 
 
 ## 19/11/25
-present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
+present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Hatem (HG), Massimo (MS), Emmanuel (ES)
 
-minutes: AW
+minutes: ES
 
 **Roundtable discussion**
 - AW: Automated tests don't work. AW is taking care of this.
-- 
+- DA: Update on RASCIL + NumPy ≥ 2. The current blocker is chain `bdsf → boost → python-casacore`, because boost hard-pins NumPy < 2.0.
+  Suggests two options:
+  1. Make `bdsf` optional. This would allow for NumPy >= 2.0 for many users.
+  2. Rebuild Boost/Python/casacore stack (private): This means we would need to maintain our own builds.
+  
+   Decision needed.
+- MS: Work is progressing smoothly.
+  - Imaging: integrate sdp imager, RASCIL works in parallel until full transition.
+  - Some functions of imaging are not done yet but it is progressing
+- DN: Issues with tests failing on certain JupyterHub instances (memory leaks) in Swiss SLC; Australian setup works fine.  
+  - Reviewed latest OSKAR version: update expected to be straightforward (except NumPy).  
+  - Attempted OpenCL for OSKAR: performance decreased instead of improving.  
+  - **Discussion:**  
+    - RJ: Should more tests be added to catch such issues?  
+    - DN: Cause unknown; more experimentation needed before adding tests
+- LG: Minor update: some compatibility issues with NumPy updates; progress ongoing.
+
+
+
 
 ## 15/10/25
 present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
