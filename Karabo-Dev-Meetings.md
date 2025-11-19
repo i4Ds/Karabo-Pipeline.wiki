@@ -12,8 +12,8 @@ minutes: ES
   Suggests two options:
   1. Make `bdsf` optional. This would allow for NumPy >= 2.0 for many users.
   2. Rebuild Boost/Python/casacore stack (private): This means we would need to maintain our own builds.
-  
-   Decision needed.
+  - CF: Maybe all that is required is the pybdsf feedstock maintained by Karabo needs to be updated? I see that it is pinned to numpy==1.23.
+
 - MS: Work is progressing smoothly.
   - Imaging: integrate sdp imager, RASCIL works in parallel until full transition.
   - Some functions of imaging are not done yet but it is progressing
@@ -34,6 +34,9 @@ minutes: ES
    - Is Kubernetes expertise still needed?  
      - RJ: Yes.
 
+**Actions:**
+- Evaluate feasibility of making `bdsf` optional and/or rebuilding Boost stack
+- AW, GH and RJ: Initiate email discussion on winter meeting topic.
 
 ## 15/10/25
 present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Andreas (AW), Massimo (MS), Emmanuel (ES)
