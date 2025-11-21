@@ -2,7 +2,7 @@
 
 
 ## 19/11/25
-present: Lukas (LG), Dev Null (DN), Chris (CF), Rohini (RJ), Pascal (PH), André (AC), Delberin Ali (DA), Hatem (HG), Massimo (MS), Emmanuel (ES)
+present: Lukas (LG), Dev Null (DN), Rohini (RJ), Pascal (PH), Hatem (HG), Massimo (MS), Emmanuel (ES)
 
 minutes: ES
 
