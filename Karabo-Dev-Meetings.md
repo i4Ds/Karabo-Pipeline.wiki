@@ -1,17 +1,15 @@
 # Meeting Minutes 2025
 
 ## 03/12/25
-present: Lukas (LG), Dev Null (DN), Rohini (RJ), Pascal (PH), Hatem (HG), Massimo (MS), Emmanuel (ES)
+present: Andreas (AW), Chris (CF)
 
 minutes: AW
 
-**Roundtable discussion**
-- AW: Broken CI pipeline seems to work. Fails occasionally due to a time out.
-- AW: No idea for topic for SKACH winter meeting.
+There was no meeting, just a short chat between AW and CF.
 
-**Actions:**
-- Evaluate feasibility of making `bdsf` optional and/or rebuilding Boost stack
-- AW, GH and RJ: Initiate email discussion on winter meeting topic.
+**Roundtable discussion**
+- AW: Broken CI pipeline seems to work. Fails occasionally due to a time out. 
+- AW: No idea for topic for SKACH winter meeting.
 
 
 ## 19/11/25
