@@ -1,19 +1,33 @@
 # Meeting Minutes 2025
 
 ## 17/12/25
-present: Lukas (LG), Dev Null (DN), Rohini (RJ), Pascal (PH), Hatem (HG), Massimo (MS), Emmanuel (ES), Andreas (AW)
+present: Lukas (LG), Dev Null (DN), Rohini (RJ), Massimo (MS), Emmanuel (ES), Andreas (AW)
 
 minutes: AW
 
-
-
 **Roundtable discussion**
+
+- ES: There will be a presentation of Karabo at the Winter SKACH Meeting. He thanks the commitee for accepting the late submission.
+
+- MS:
+  - SKA SDP runs next to OSKAR and RASCIL
+  - Started with testing HI pipeline, will update notebook
+  - Current status of work: see github branch `rascil-to-sdp`
+
+- DN:
+  - Worked on getting GPU into spack container
+  - Compiled showcase based on source finding notebooks
+  
 - DA:
   - Built dev packages against NumPy 2.2; PyBDSF now builds successfully.
   - Boost isn’t blocking; next step: pin libboost-python=1.88.0 to find remaining dependency issues.
   - Using conda-forge libboost- sub-packages* (may drop generic boost).
   - PyBDSF needs libboost-python-devel (build) + libboost-python (runtime).
 
+- AW: stil working on CI/CD fails. Github action runner cannot find `mpirun`, although it's installed from the dependencies. 
+
+**Actions:**
+- MS and AW will have chat regarding presentation at SKACH meeting.
 
 
 ## 03/12/25
