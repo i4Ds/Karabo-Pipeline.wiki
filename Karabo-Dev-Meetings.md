@@ -1,7 +1,7 @@
 # Meeting Minutes 2025
 
 ## 17/12/25
-present: Andreas (AW), Chris (CF)
+present: Lukas (LG), Dev Null (DN), Rohini (RJ), Pascal (PH), Hatem (HG), Massimo (MS), Emmanuel (ES), Andreas (AW)
 
 minutes: AW
 
