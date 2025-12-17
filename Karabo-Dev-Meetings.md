@@ -8,7 +8,11 @@ minutes: AW
 
 
 **Roundtable discussion**
-
+- DA:
+  - Built dev packages against NumPy 2.2; PyBDSF now builds successfully.
+  - Boost isn’t blocking; next step: pin libboost-python=1.88.0 to find remaining dependency issues.
+  - Using conda-forge libboost- sub-packages* (may drop generic boost).
+  - PyBDSF needs libboost-python-devel (build) + libboost-python (runtime).
 
 
 
