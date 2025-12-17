@@ -1,5 +1,17 @@
 # Meeting Minutes 2025
 
+## 17/12/25
+present: Andreas (AW), Chris (CF)
+
+minutes: AW
+
+
+
+**Roundtable discussion**
+
+
+
+
 ## 03/12/25
 present: Andreas (AW), Chris (CF)
 
