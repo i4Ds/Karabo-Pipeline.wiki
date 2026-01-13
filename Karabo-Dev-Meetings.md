@@ -1,3 +1,17 @@
+# Meeting Minutes 2026
+
+## 14/01/26
+present: Lukas (LG), Dev Null (DN), Rohini (RJ), Massimo (MS), Emmanuel (ES), Delberin (DA), Andreas (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+**Actions**
+
+
+***
+
 # Meeting Minutes 2025
 
 ## 17/12/25
@@ -551,3 +565,4 @@ Note some useful links:
 * https://confluence.skatelescope.org/display/SE/RASCIL+feature+PI+24 
 * https://confluence.skatelescope.org/display/SE/RASCIL+usage+review+PI+23
 * https://confluence.skatelescope.org/display/SE/RASCIL+maintainance+plan+PI+23 
+
