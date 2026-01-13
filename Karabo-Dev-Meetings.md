@@ -7,8 +7,11 @@ minutes: AW
 
 **Roundtable discussion**
 
-**Actions**
+- AW: 
+  - CI/CD issue solved. Waiting for PR to be approved.
+  - Karabo demo site now runs on Renkulab.io V2 (https://renkulab.io/p/menkalinan56/swissskadays-karabo-workshop)
 
+**Actions**
 
 ***
 
