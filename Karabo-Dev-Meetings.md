@@ -1,7 +1,7 @@
 # Meeting Minutes 2026
 
 ## 14/01/26
-present: Lukas (LG), Dev Null (DN), Rohini (RJ), Massimo (MS), Emmanuel (ES), Delberin (DA), Andreas (AW)
+present: Lukas (LG), Dev Null (DN), Rohini (RJ), Massimo (MS), Emmanuel (ES), Andreas (AW)
 
 minutes: AW
 
@@ -10,6 +10,12 @@ minutes: AW
 - AW: 
   - CI/CD issue solved. Waiting for PR to be approved.
   - Karabo demo site now runs on Renkulab.io V2 (https://renkulab.io/p/menkalinan56/swissskadays-karabo-workshop)
+
+- DA:
+   - Currently working on pinning `libboost-python 1.88.0` to expose remaining blockers, validating PyBDSF builds (build-time vs runtime Boost requirements confirmed), and testing clean local environments before CI integration. 
+   - Highest supported Python version is currently Python 3.10. Higher versions are blocked by unresolved dependency compatibility in the Conda stack.
+   - Current challenges: Remaining dependency resolution issues around NumPy 2.2, especially identifying which package still prevents full solver convergence after confirming Boost itself is not the blocker.
+ - DN: Their Karabo docker image works on Daint's GH200 GPUs, but OSKAR is not optimized for arm64. Thus performance is disappointing.
 
 **Actions**
 
