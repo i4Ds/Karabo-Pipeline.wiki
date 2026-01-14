@@ -1,7 +1,9 @@
 # Meeting Minutes 2026
 
 ## 14/01/26
-present: Lukas (LG), Dev Null (DN), Rohini (RJ), Massimo (MS), Emmanuel (ES), Andreas (AW)
+present: Lukas (LG), Rohini (RJ), Massimo (MS), Emmanuel (ES), Andreas (AW)
+
+written input from Delberin (DA) and Dev Null (DN)
 
 minutes: AW
 
