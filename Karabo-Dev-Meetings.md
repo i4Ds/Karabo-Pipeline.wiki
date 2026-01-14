@@ -1,7 +1,7 @@
 # Meeting Minutes 2026
 
 ## 14/01/26
-present: Lukas (LG), Rohini (RJ), Massimo (MS), Emmanuel (ES), Andreas (AW)
+present: Rohini (RJ), Chris Finlay (CF), Massimo (MS), Emmanuel (ES), Andreas (AW)
 
 written input from Delberin (DA) and Dev Null (DN)
 
@@ -19,7 +19,22 @@ minutes: AW
    - Current challenges: Remaining dependency resolution issues around NumPy 2.2, especially identifying which package still prevents full solver convergence after confirming Boost itself is not the blocker.
  - DN: Their Karabo docker image works on Daint's GH200 GPUs, but OSKAR is not optimized for arm64. Thus performance is disappointing.
 
+- EM: Could solve issue with CSCS. Data from SDC 3 is now publicly available. Will report on SKACH Winter Meeting.
+
+- MS:
+  - Currently working on transition for image cleaning.
+  - Adding user feature sky model from FITS.
+
+- RJ:
+   - Had a chat with DN how to include their work in SKACH.
+   - Have a look at conference announced in Slack channel. Appears to be a computing conference in the first place.
+
+- CF: We keep integration of tabascal on hold until sdp transition.
+
+ 
 **Actions**
+- LG on sick leave. AW will force push PR to main since there are only minor changes.
+
 
 ***
 
