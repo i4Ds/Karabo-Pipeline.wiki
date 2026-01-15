@@ -26,7 +26,7 @@ minutes: AW
   - Adding user feature sky model from FITS.
 
 - RJ:
-   - Had a chat with DN how to include their work in SKACH.
+   - Had a chat with DN how to include their work in SRCNet.
    - Have a look at conference announced in Slack channel. Appears to be a computing conference in the first place.
 
 - CF: We keep integration of tabascal on hold until sdp transition.
