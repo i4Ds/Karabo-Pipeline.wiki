@@ -1,3 +1,6 @@
+# Meeting Minutes 2026
+
+
 ## 28/01/26
 present: 
 
@@ -11,9 +14,6 @@ minutes: AW
 
 
 **Actions**
-
-
-# Meeting Minutes 2026
 
 ## 14/01/26
 present: Rohini (RJ), Chris Finlay (CF), Massimo (MS), Emmanuel (ES), Andreas (AW)
