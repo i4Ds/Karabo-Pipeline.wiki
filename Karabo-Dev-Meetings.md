@@ -1,3 +1,18 @@
+## 28/01/26
+present: 
+
+minutes: AW
+
+**Roundtable discussion**
+
+- AW: 
+  - CI/CD issue solved. AW did force merge. All tests now pass.
+  - Working on issue [reduce deconvolution iterations in unit tests.](https://github.com/i4Ds/Karabo-Pipeline/issues/647). It's a good opportunity to see if all tests are up-to-date.
+
+
+**Actions**
+
+
 # Meeting Minutes 2026
 
 ## 14/01/26
