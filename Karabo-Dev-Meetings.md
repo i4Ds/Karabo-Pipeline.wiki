@@ -1,7 +1,7 @@
 # Meeting Minutes 2026
 
 ## 25/02/26
-present: Rohini (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Andreas Wassmer (AW)
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Andreas Wassmer (AW)
 
 minutes: AW
 
