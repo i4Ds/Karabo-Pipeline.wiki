@@ -8,10 +8,13 @@ minutes: AW
 **Roundtable discussion**
 
 - AW: Issue [reduce deconvolution iterations in unit tests.](https://github.com/i4Ds/Karabo-Pipeline/issues/647) solved. This speeds up the test pipline. It's finished after 25 mins now (was 45 mins).
-
+- MS:
+  - Working on creating a sky model from FITS files.
+  - Transition away from RASCIL is on its way.
+- ES: Please express your interest for the SKACH/INAF workshop by 26 February. See mail from Mark Sargent.
 
 **Actions**
-
+- MS: describe test cases: AW will discuss scenarios with ETHZ.
 
 
 ## 28/01/26
