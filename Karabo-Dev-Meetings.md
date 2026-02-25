@@ -1,5 +1,18 @@
 # Meeting Minutes 2026
 
+## 25/02/26
+present: 
+
+minutes: AW
+
+**Roundtable discussion**
+
+- AW: Issue [reduce deconvolution iterations in unit tests.](https://github.com/i4Ds/Karabo-Pipeline/issues/647) solved. This speeds up the test pipline. It's finished after 25 mins now (was 45 mins).
+
+
+**Actions**
+
+
 
 ## 28/01/26
 present: 
