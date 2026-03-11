@@ -1,5 +1,17 @@
 # Meeting Minutes 2026
 
+## 11/03/26
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+- AW: About to test the new feedstock with packages labelled test. Some problems need attention.
+
+**Actions**
+
+
 ## 25/02/26
 present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Andreas Wassmer (AW)
 
