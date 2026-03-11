@@ -1,15 +1,16 @@
 # Meeting Minutes 2026
 
 ## 11/03/26
-present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Andreas Wassmer (AW)
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Hatem Ghorbel (HG), Dev Null (DN), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
 
 - AW: About to test the new feedstock with packages labelled test. Some problems need attention.
-- MS: Functionalities are finished. Has written document on his branch
-- DN: If you get rid of RASCIL, the pipeline works with numpy 2.0. Created a docker image to test. 
+- MS: Functionalities are finished. Has written document which can be found on his branch
+- DN: Created docker image running with numpy 2.0. They report that if you get rid of RASCIL, the pipeline works with numpy 2.0.  
+- RJ: Update on our backlog on https://miro.com/app/board/uXjVICV_wqU=/
 
 **Actions**
 
