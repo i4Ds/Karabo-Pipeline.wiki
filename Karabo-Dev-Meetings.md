@@ -8,6 +8,8 @@ minutes: AW
 **Roundtable discussion**
 
 - AW: About to test the new feedstock with packages labelled test. Some problems need attention.
+- MS: Functionalities are finished. Has written document on his branch
+- DN: If you get rid of RASCIL, the pipeline works with numpy 2.0. Created a docker image to test. 
 
 **Actions**
 
