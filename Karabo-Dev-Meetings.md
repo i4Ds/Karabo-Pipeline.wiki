@@ -1,17 +1,17 @@
 # Meeting Minutes 2026
 
-## 20/04/26
+## 20/04/26 (informal meeting)
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
-We want to get a out a new version of Karabo including Massimo's work. We keep the old version of the API for Rascil Imager but issue a deprecation warning.
-Include WSClean into SDP and add warnings for deprication
---> make a new release
-Then work on RASCIL free version
+
+We want to get a out a new version of Karabo, finally including Massimo's work. We keep the old version of the API for Rascil Imager in that release. But issue a deprecation warning, and directing the user to the new API. 
 
 **Actions**
+- Make sure there is a SimulationBackend for SDP, like `SimulationBackend.RASCIL`. 
+- Include WSClean into SDP and add warnings for deprication.
 
 
 ## 11/03/26
