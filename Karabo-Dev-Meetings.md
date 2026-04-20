@@ -7,12 +7,9 @@ minutes: AW
 
 **Roundtable discussion**
 We want to get a out a new version of Karabo including Massimo's work. We keep the old version of the API for Rascil Imager but issue a deprecation warning.
-
-
-- AW: About to test the new feedstock with packages labelled test. Some problems need attention.
-- MS: Functionalities are finished. Has written document which can be found on his branch
-- DN: Created docker image running with numpy 2.0. They report that if you get rid of RASCIL, the pipeline works with numpy 2.0.  
-- RJ: Update on our backlog on https://miro.com/app/board/uXjVICV_wqU=/
+Include WSClean into SDP and add warnings for deprication
+--> make a new release
+Then work on RASCIL free version
 
 **Actions**
 
