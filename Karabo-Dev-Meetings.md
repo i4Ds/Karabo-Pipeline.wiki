@@ -7,7 +7,7 @@ minutes: AW
 
 **Roundtable discussion**
 
-We want to get a out a new version of Karabo, finally including Massimo's work. We keep the old version of the API for Rascil Imager in that release. But issue a deprecation warning, and directing the user to the new API. 
+We want to release a new version of Karabo asap, finally including Massimo's work. We keep the old version of the API for RASCIL Imager in that release. But the code will issue a deprecation warning, and direct the user to the new API. 
 
 **Actions**
 - Make sure there is a SimulationBackend for SDP, like `SimulationBackend.RASCIL`. 
