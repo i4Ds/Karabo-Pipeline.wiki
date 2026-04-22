@@ -8,6 +8,7 @@ minutes: AW
 **Roundtable discussion**
 
 - AW: Delberin provided Karabo version that uses NumPy 2.0. Type conversion needed in order to use it. What has been done?
+- AW: I have the impression that there are three still unlinked version around: with 3.10, with Numpy 2, with SDP instead of RASCIL. How do we proceed?
 
 **Actions**
 
