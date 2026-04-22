@@ -7,7 +7,8 @@ minutes: AW
 
 **Roundtable discussion**
 
-- 
+- AW: Delberin provided Karabo version that uses NumPy 2.0. Type conversion needed in order to use it. What has been done?
+
 **Actions**
 
 
