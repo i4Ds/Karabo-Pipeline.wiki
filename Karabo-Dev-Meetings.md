@@ -1,5 +1,17 @@
 # Meeting Minutes 2026
 
+## 22/04/26
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Emmanuel de Salis (ES), Hatem Ghorbel (HG), Dev Null (DN), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+- 
+**Actions**
+
+
+
 ## 20/04/26 (informal meeting)
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
