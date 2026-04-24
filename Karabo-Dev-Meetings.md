@@ -9,10 +9,10 @@ minutes: AW
 
 - AW: Delberin provided Karabo version that uses NumPy 2.0. Type conversion needed in order to use it. What has been done?
 - AW: I have the impression that there are three still unlinked version around: with Python 3.10, with Numpy 2 and Python 3.11, with SDP instead of RASCIL. How do we proceed?
-- MS: Add deprication warnings in next first, then remove old API.  
+- MS: Add deprecation warnings in next first, then remove old API.  
 
 **Actions**
-- MS will finish the SDP version (add the deprication warnings), then we'll do release.
+- MS will finish the SDP version (add the deprecation warnings), then we'll do release.
 - After that, we deal with Delberin's version.
 
 
@@ -27,7 +27,7 @@ We want to release a new version of Karabo asap, finally including Massimo's wor
 
 **Actions**
 - Make sure there is a SimulationBackend for SDP, like `SimulationBackend.RASCIL`. 
-- Include WSClean into SDP and add warnings for deprication.
+- Include WSClean into SDP and add warnings for deprecation.
 
 
 ## 11/03/26
