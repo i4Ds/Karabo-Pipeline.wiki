@@ -1,5 +1,22 @@
 # Meeting Minutes 2026
 
+## 06/05/26
+present: Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+- AW presents the roadmap. We'll release version 0.35 mid of June supporting both RASCIL and SDP.
+- MS will file a pull request. AW will review it.
+- CF will the the new version. Needs access to x64 machine. HES-SO tries to get an account on their server.
+  
+
+**Actions**
+- CF: Testing the release with the demo notebook
+
+
+
 ## 22/04/26
 present: Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
 
