@@ -10,8 +10,8 @@ minutes: AW
 - AW presents the roadmap. We'll release version 0.35 mid of June supporting both RASCIL and SDP.
 - MS will file a pull request. AW will review it.
 - CF will the the new version. Needs access to x64 machine. HES-SO tries to get an account on their server.
-  
-<img width="600" alt="Roadmap for Karabo version merge" src="https://github.com/user-attachments/assets/3cc95170-8621-4c3b-9ff3-5419b6c02bab" />
+
+<img width="600" alt="karabo-merge-roadmap" src="https://github.com/user-attachments/assets/c8c8b38c-00e3-4142-84a2-69655e78333d" />
 
 
 **Actions**
