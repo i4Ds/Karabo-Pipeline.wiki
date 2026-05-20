@@ -1,5 +1,19 @@
 # Meeting Minutes 2026
 
+## 20/05/26
+present: Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+- 
+
+**Actions**
+- 
+
+
+
 ## 06/05/26
 present: Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
 
