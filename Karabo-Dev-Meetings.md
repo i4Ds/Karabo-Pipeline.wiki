@@ -1,16 +1,19 @@
 # Meeting Minutes 2026
 
 ## 20/05/26
-present: Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
+present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
 
-- 
-
+- MS: Was able to fix the type hints. Now working on some failures reported from Chris. Will push a new release shortly.
+- CF: Did unit tests. There are some issues to address. Tests on his machine run much faster than on the ones on Massimos' branch.
+- CF: Call for abstracts for Swiss SKA Days is out (due June 22).
+ 
 **Actions**
-- 
+- AW reviews Massimo' PR.
+- AW: Ask Dev Null about status of ARM support. 
 
 
 
