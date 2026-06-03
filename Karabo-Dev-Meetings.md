@@ -46,7 +46,7 @@ minutes: AW
 - MS will file a pull request. AW will review it.
 - CF will the the new version. Needs access to x64 machine. HES-SO tries to get an account on their server.
 
-<img width="600" alt="karabo-merge-roadmap" src="https://github.com/user-attachments/assets/c8c8b38c-00e3-4142-84a2-69655e78333d" />
+<img width="600" alt="Karabo_roadmap" src="https://github.com/user-attachments/assets/bd1b3da9-4de9-4b52-8721-01cf2e961a22" />
 
 
 **Actions**
