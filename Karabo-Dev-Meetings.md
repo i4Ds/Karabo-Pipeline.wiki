@@ -1,5 +1,15 @@
 # Meeting Minutes 2026
 
+## 03/06/26
+present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+**Actions**
+
+
 ## 20/05/26
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
@@ -12,7 +22,7 @@ minutes: AW
 - CF: Call for abstracts for Swiss SKA Days is out (due June 22).
  
 **Actions**
-- AW reviews Massimo' PR.
+- AW reviews Massimo's PR.
 - AW: Ask Dev Null about status of ARM support. 
 
 
