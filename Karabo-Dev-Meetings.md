@@ -1,14 +1,20 @@
 # Meeting Minutes 2026
 
 ## 03/06/26
-present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
+present: Emmanuel de Salis (ES), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
 
-**Actions**
+- AW: Accepted Massimo's PR. 
+- MS: Finished his PR. ska-sdp is still version 0.1.x. Would be great if we could update to at least 0.4.x
 
+
+**Actions**
+- AW: Ask Dev Null about status of ARM support(!)
+- AW: Present latest version at SKACH Consortium meeting
+- MS: Presenting latest version at Swiss SKA Days
 
 ## 20/05/26
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
