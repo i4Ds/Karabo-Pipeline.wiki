@@ -7,14 +7,16 @@ minutes: AW
 
 **Roundtable discussion**
 
-- AW: Accepted Massimo's PR. 
+- AW: Accepted Massimo's PR. AW works on some problems with the CI/CD pipeline. We cannot build a conda release.
 - MS: Finished his PR. ska-sdp is still version 0.1.x. Would be great if we could update to at least 0.4.x
-
+- ES: What are next steps? AW: MS will remove RASCIL from Karabo, then Delberin will update Python to version 3.12. We should aim for a release in August.
+- ES: There is no news regarding the SKA Data Challenge 4. We are still waiting for the assignments.
 
 **Actions**
 - AW: Ask Dev Null about status of ARM support(!)
-- AW: Present latest version at SKACH Consortium meeting
-- MS: Presenting latest version at Swiss SKA Days
+- AW: Presents latest version at SKACH Consortium meeting
+- MS: Presents latest version at Swiss SKA Days
+
 
 ## 20/05/26
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
