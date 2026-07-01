@@ -15,6 +15,7 @@ minutes: AW
 - AW: 
   - Jupyter notebooks will not work in latest Karabo release. AW is working on this. 
   - Mark Sargent has contact to a guy from Spain who will work on the simulation of system noise. There will be a first meeting on August 10.
+  - Will be on holiday leave until July 24
 
 
 ## 03/06/26
