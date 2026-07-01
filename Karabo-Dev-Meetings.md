@@ -1,8 +1,24 @@
 # Meeting Minutes 2026
 
-## 03/06/26
-present: Emmanuel de Salis (ES), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
+## 01/07/26
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
+minutes: AW
+
+**Roundtable discussion**
+- MS: Is now working on removing RASCIL. Will contact Delberin once this is done.
+- CF: Once we updated to latest Python we may focus on including tabascal
+- RJ: 
+  - Updating the SKA array configs may be necessary.
+  - There will be some folks from SKAO on SKA days.
+  - Lukas' contracts ends soon. What would we need from him?
+- AW: 
+  - Jupyter notebooks will not work in latest Karabo release. AW is working on this. 
+  - Mark Sargent has contact to a guy from Spain who will work on the simulation of system noise. There will be a first meeting on August 10.
+
+
+## 03/06/26
+present: Emmanuel de Salis (ES), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (A
 minutes: AW
 
 **Roundtable discussion**
