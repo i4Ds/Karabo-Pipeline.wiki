@@ -1,5 +1,18 @@
 # Meeting Minutes 2026
 
+## 12/08/26
+present: Rohini Joshi (RJ), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+- AW: New collaborator Cristobal Bordiu. He works at the Osservatorio Astrofisico di Catania. He’ll work on adding a thermal noise module
+
+
+## 03/06/26
+present: Emmanuel de Salis (ES), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (A
+minutes: AW
+
 ## 01/07/26
 present: Rohini Joshi (RJ), Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
