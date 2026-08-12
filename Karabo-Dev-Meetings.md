@@ -6,7 +6,11 @@ present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 minutes: AW
 
 **Roundtable discussion**
-- AW: New collaborator Cristobal Bordiu. He works at the Osservatorio Astrofisico di Catania. He’ll work on adding a thermal noise module.
+- AW:
+     - New collaborator Cristobal Bordiu. He works at the Osservatorio Astrofisico di Catania. He’ll work on adding a thermal noise module.
+     - Need to convert OSKAR telescope files to SKA-SDP files.
+     - Shift the meeting to Tuesday. Next meeting will be at 25/08/26.
+- MS: Removed RASCIL completely. Tests all pass.
 
 
 ## 01/07/26
