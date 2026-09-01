@@ -1,11 +1,27 @@
 # Meeting Minutes 2026
 
 ## 01/09/26
-present: Massimo De Santis (MS), Chris Finlay (CF), Rohini Joshi (RJ), Dev Null (DN), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Massimo De Santis (MS), Chris Finlay (CF), Andre Csillaghy (AC), Dev Null (DN), Cristobal Bordiu (CB), Hatem Ghorbel (HG), Rohini Joshi (RJ), Mark Sargent (MSa), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
+- CB: Introduces himself, will work on improving Karabo, especially in adding system noise. Noise calculation should be part of Karabo.
+. MS: RASCIL has been removed, it has been replaced by SDP, but still an old one.
+- DN: Was able to build an old version by bypassing the conda packaging. For ARM we need to duplicate all the packages. SPAK could be an option.
+- CF: 
+- AW: Antennae layout do not match between OSKAR and SDP. MaS: Maybe the SKA online tools may help with this task.
+- RJ:
+  - Updated the roadmap
+  - Needs users / use cases. We need a tester to apply those use cases.
+  - CB: Is willing to share feedback of their runs.
+  - Move code base from i4ds umbrella to a new SKACH organisation.
+- Msa: Why not propose to SKAO science team to talk about Karabo?
+- DN: We should reproduce the examples in SKA Confluence 
+
+Actions:
+- Finish the transition to Python 3.12 --> DA
+- AW: Have a look at SKA science book and look for use cases.  
 
 
 ## 12/08/26
