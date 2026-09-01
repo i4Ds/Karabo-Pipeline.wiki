@@ -10,7 +10,8 @@ minutes: AW
 . MS: RASCIL has been removed, it has been replaced by SDP, but still an old one.
 - DN: Was able to build an old version by bypassing the conda packaging. For ARM we need to duplicate all the packages. SPAK could be an option.
 - CF: 
-- AW: Antennae layout do not match between OSKAR and SDP. MaS: Maybe the SKA online tools may help with this task.
+- AW: Antenna layout do not match between OSKAR and SDP. MaS: Maybe the SKA online tools may help with this task.
+   - CF: Karabo should have its own representation of the setup that's taylored to the need of various tools that'll be added in the future. 
 - RJ:
   - Updated the roadmap
   - Needs users / use cases. We need a tester to apply those use cases.
@@ -21,7 +22,9 @@ minutes: AW
 
 Actions:
 - Finish the transition to Python 3.12 --> DA
-- AW: Have a look at SKA science book and look for use cases.  
+- AW:
+   - Have a look at SKA science book and look for use cases.
+   -    
 
 
 ## 12/08/26
