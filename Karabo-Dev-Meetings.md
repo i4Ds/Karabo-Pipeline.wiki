@@ -1,5 +1,13 @@
 # Meeting Minutes 2026
 
+## 01/09/26
+present: Massimo De Santis (MS), Chris Finlay (CF), Delberin Ali (DA), Rohini Joshi (RJ), Dev Null (DN), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+
 ## 12/08/26
 present: Massimo De Santis (MS), Chris Finlay (CF), Andreas Wassmer (AW)
 
