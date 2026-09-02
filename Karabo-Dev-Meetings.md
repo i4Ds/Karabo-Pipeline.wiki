@@ -9,7 +9,6 @@ minutes: AW
 - CB: Introduces himself, will work on improving Karabo, especially in adding system noise. Noise calculation should be part of Karabo.
 . MS: RASCIL has been removed, it has been replaced by SDP, but still an old one.
 - DN: Was able to build an old version by bypassing the conda packaging. For ARM we need to duplicate all the packages. SPAK could be an option.
-- CF: 
 - AW: Antenna layout do not match between OSKAR and SDP. MaS: Maybe the SKA online tools may help with this task.
    - CF: Karabo should have its own representation of the setup that's taylored to the need of various tools that'll be added in the future. 
 - RJ:
@@ -17,8 +16,20 @@ minutes: AW
   - Needs users / use cases. We need a tester to apply those use cases.
   - CB: Is willing to share feedback of their runs.
   - Move code base from i4ds umbrella to a new SKACH organisation.
-- Msa: Why not propose to SKAO science team to talk about Karabo?
-- DN: We should reproduce the examples in SKA Confluence 
+- MSa: Why not propose to SKAO science team to talk about Karabo?
+- DN: We should reproduce the examples in SKA Confluence: https://confluence.skatelescope.org/display/SWSI/PI25+Low+G5+-+Dataset+and+Pipeline+parameters
+
+**Development Priorities**
+| What | Priority | Who |
+|---|---|---|
+| Implememt Karabo telescope model | 1 | CB |
+| Noise model (incl. SEFD harvesting) | 2 | CB |
+| End-to-end tests | 3 | tbd |
+| Compile benchmarking suite/use cases | 2 | MS |
+| Upgrade to latest version SDP | 1 | MS |
+| Update developer documentation | | -- |
+| Better onbaording of users | | -- |
+| Edit/update user manuals | | AW |
 
 Actions:
 - Finish the transition to Python 3.12 --> DA
