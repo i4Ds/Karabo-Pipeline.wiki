@@ -31,11 +31,14 @@ minutes: AW
 | Better onbaording of users | | -- |
 | Edit/update user manuals | | AW |
 
+**Roadmap**
+
+<img width="800" alt="IMG_E0426" src="https://github.com/user-attachments/assets/08d94350-c7db-4c34-b19c-9f14457e77ac" />
+
 Actions:
-- Finish the transition to Python 3.12 --> DA
+- Finish the transition to Python 3.13 --> DA
 - AW:
    - Have a look at SKA science book and look for use cases.
-   -    
 
 
 ## 12/08/26
