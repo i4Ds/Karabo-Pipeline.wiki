@@ -12,10 +12,11 @@ minutes: AW
 - AW: Antenna layout do not match between OSKAR and SDP. MaS: Maybe the SKA online tools may help with this task.
    - CF: Karabo should have its own representation of the setup that's taylored to the need of various tools that'll be added in the future. 
 - RJ:
-  - Updated the roadmap
-  - Needs users / use cases. We need a tester to apply those use cases.
+  - Updated the roadmap on Miro (https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14)
+  - Karabo needs users and CHSRC needs use cases. Need a PoC to get this started and flesh it out further.
+  - Positioning Karabo as a tool for SV ideas help/proposal submission helper
   - CB: Is willing to share feedback of their runs.
-  - Move code base from i4ds umbrella to a new SKACH organisation.
+  - Move code base from i4ds umbrella to a new CHSRC organisation.
 - MSa: Why not propose to SKAO science team to talk about Karabo?
 - DN: We should reproduce the examples in SKA Confluence: https://confluence.skatelescope.org/display/SWSI/PI25+Low+G5+-+Dataset+and+Pipeline+parameters
 
