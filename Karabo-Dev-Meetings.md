@@ -1,5 +1,19 @@
 # Meeting Minutes 2026
 
+## 08/09/2026
+present: Chris Finlay (CF), Delberin Ali (DA), Massimo De Santis (MS), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+- AW: Warp-up of backlog on Miro board
+- DA:
+    - Working on selecting version to build for Karabo-Feedstock
+    - Setting up an AI agentic upgrade of Karabo build pipeline
+- MS: Fixed a bug in his branch which needs to be merged into main. DA will take care about this.
+- CF: Link to the SKAO Science Book: https://www.skao.int/en/science-users/aaskaii#__otpm6
+
+
 ## 01/09/26
 present: Massimo De Santis (MS), Chris Finlay (CF), Andre Csillaghy (AC), Dev Null (DN), Cristobal Bordiu (CB), Hatem Ghorbel (HG), Rohini Joshi (RJ), Mark Sargent (MSa), Andreas Wassmer (AW)
 
