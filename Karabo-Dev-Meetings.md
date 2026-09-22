@@ -5,11 +5,18 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 22/09/2026
-present: Chris Finlay (CF), Delberin Ali (DA), Massimo De Santis (MS), Andreas Wassmer (AW)
+present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
+- DA:
+  - The latest release (v0.36.0) is finally out. Python 3.12 is supported and Numpy > 2.0.
+  - Set up weekly (every Mon) update scanner using AI. We need to by tokens. Agent reviews the upgraded packages and issues a PR to be reviewed by dev team.
+  - Daily test CI/CD pipeline was shortened. Runs now only pytest.
+- AW: Fix errors documentation. Will test container on HPC systems.
+- MS: Fixed a bug in beam pattern calculation.
+- CF: Was working on tabsim. The code is now using CUDA kernel and will be using Dask.
 
 
 ## 08/09/2026
