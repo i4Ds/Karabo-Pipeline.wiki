@@ -5,7 +5,7 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 22/09/2026
-present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Andreas Wassmer (AW)
+present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
@@ -17,6 +17,7 @@ minutes: AW
 - AW: Fix errors documentation. Will test container on HPC systems.
 - MS: Fixed a bug in beam pattern calculation.
 - CF: Was working on tabsim. The code is now using CUDA kernel and will be using Dask.
+- CB (via Slack): Started working on the new telescope model.
 
 
 ## 08/09/2026
