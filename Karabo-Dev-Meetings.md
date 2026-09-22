@@ -2,6 +2,14 @@
 ### Link to the Miro board with the roadmap and the backlog:
 https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 
+## 22/09/2026
+present: Chris Finlay (CF), Delberin Ali (DA), Massimo De Santis (MS), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+
 ## 08/09/2026
 present: Chris Finlay (CF), Delberin Ali (DA), Massimo De Santis (MS), Andreas Wassmer (AW)
 
