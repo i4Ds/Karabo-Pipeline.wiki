@@ -5,15 +5,27 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 06/10/2026
-present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Rohini Joshi (RJ), Delberin Ali (DA), Massimo De Santis (MS), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
 **Roundtable discussion**
 - AW: Dependabot should not create PRs against main.
+- DA/CF: 
+   - Created a feedstock for ARM architecture. 
+   - CF: Removed obsolete package from repo.
+   - DA: We now have a agent, that scans for updates, pulls them and creates a PR to be reviewed --> need to buy more tokens. Maybe over SKACH budget?
+   - Karabo now runs natively on Grace Hopper.
+- RJ: How many tokens do we need?
+- DA: SKA-SDP package is version 1.4.1 --> we keep this for now --> add to roadmap
+- CB:
+   - Started working on new telescope model. Best way: replace old files with more suitable format, e.g. JSON.  
+   - Some of the definition files are badly outdated. We need a "translation agent".
+- RJ: We may need to relocate Karabo repo to another multi-organisation repo. There should be a note on how to cite and who did the funding.
 
-**Actions** 
-
+**Actions**
+- AW: Add new branch "develop" to use for dependabot.
+- AW: Check with RJ how to fund the agent tokens.
 
 
 ## 22/09/2026
