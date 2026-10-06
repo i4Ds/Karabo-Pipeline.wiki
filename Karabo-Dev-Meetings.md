@@ -4,6 +4,17 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
+## 06/10/2026
+present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+
+**Actions** 
+
+
+
 ## 22/09/2026
 present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
