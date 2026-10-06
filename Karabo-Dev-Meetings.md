@@ -10,6 +10,7 @@ present: Delberin Ali (DA), Massimo De Santis (MS), Emmanuel de Salis (ES), Chri
 minutes: AW
 
 **Roundtable discussion**
+- AW: Dependabot should not create PRs against main.
 
 **Actions** 
 
