@@ -21,7 +21,7 @@ minutes: AW
 - CB:
    - Started working on new telescope model. Best way: replace old files with more suitable format, e.g. JSON.  
    - Some of the definition files are badly outdated. We need a "translation agent".
-- RJ: We may need to relocate Karabo repo to another multi-organisation repo. There should be a note on how to cite and who did the funding.
+- RJ: We may need to relocate Karabo repo to another multi-organisation repo. Unfortunately, github/skach is already taken. There should be a note on how to cite and who did the funding.
 
 **Actions**
 - AW: Add new branch "develop" to use for dependabot.
