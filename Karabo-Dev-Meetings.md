@@ -13,10 +13,12 @@ minutes: AW
 - DA:
   - Added Conda builds and installation tests for linux-64 and linux-aarch64; builds passed, installation tests still running. Fixed ARM64 floating-point issue causing previous test failure; ARM64 validation pending.
   - Dependency maintenance agent now detects updates, creates issues, and can prepare update PRs. AOtools 1.0.8 validation succeeded; next step is automatic validation for update PRs.
+- AW: Could close about 10 old issues together with DA. Work in progress.
+
 
 
 ## 06/10/2026
-present: Rohini Joshi (RJ), Delberin Ali (DA), Massimo De Santis (MS), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Rohini Joshi (RJ), André Csillaghy (AC), Delberin Ali (DA), Massimo De Santis (MS), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
