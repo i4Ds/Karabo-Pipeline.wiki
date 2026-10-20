@@ -4,6 +4,17 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
+## 20/10/2026
+present: Rohini Joshi (RJ), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
+minutes: AW
+
+**Roundtable discussion**
+- DA:
+  - Added Conda builds and installation tests for linux-64 and linux-aarch64; builds passed, installation tests still running. Fixed ARM64 floating-point issue causing previous test failure; ARM64 validation pending.
+  - Dependency maintenance agent now detects updates, creates issues, and can prepare update PRs. AOtools 1.0.8 validation succeeded; next step is automatic validation for update PRs.
+
+
 ## 06/10/2026
 present: Rohini Joshi (RJ), Delberin Ali (DA), Massimo De Santis (MS), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
