@@ -5,7 +5,7 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 20/10/2026
-present: Rohini Joshi (RJ), Chris Finlay (CF), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
@@ -13,11 +13,14 @@ minutes: AW
 - DA:
   - Added Conda builds and installation tests for linux-64 and linux-aarch64; builds passed, installation tests still running. Fixed ARM64 floating-point issue causing previous test failure; ARM64 validation pending.
   - Dependency maintenance agent now detects updates, creates issues, and can prepare update PRs. AOtools 1.0.8 validation succeeded; next step is automatic validation for update PRs.
-- AC: Working on Apple Silicon (M5) version of Karabo. Status?
+- AC: Working on Apple Silicon (M5) version of Karabo. Still work in progress. Will keep it as a separate branch.
+- CF: Nothing to report. Advocates to put ARM version into this release. Next major release should be updating SKA-SDP package --> **all agreed on this**
 - AW: Could close about 10 old issues together with DA. Work in progress.
-- RJ: How to proceed with repo merge?
+- RJ: How to proceed with repo merge. Is part of initiative to bring the SKACH digital assets under one hood. To CF: shall we merge tabascal as well?
+- CB: Work on telescope model is going on. JSON files now store the telescope definitions. The defintions are pulled in automatically from SKA website. Will first do SKA telescopes first. 
 
-
+**Actions**
+- AW set up (private) test repo to test transfer of repo.
 
 
 ## 06/10/2026
