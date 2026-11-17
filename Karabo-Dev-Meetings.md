@@ -9,6 +9,21 @@ present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal 
 
 minutes: AW
 
+- AW: Preparing version 0.37.0. We do the release despite the container issue.
+- CF: nothing to report
+- RJ: 
+   - Had a presentation at ADASS in Perth
+   - There is now a Keycloak in place for login to SKACH resources
+   - Call for contributions for SKACH winter meeting is out
+   - There will be the PASC conference in Lugano. Contributions?
+- CB:
+   - Migration to new structure for telescopes done
+   - Will attend a VLBA workshop
+- AC: Working on use cases for sun observations.
+
+
+**Actions**
+- AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo
 
 
 ## 03/11/2026
