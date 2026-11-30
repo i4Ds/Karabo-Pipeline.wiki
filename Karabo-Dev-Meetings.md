@@ -11,7 +11,7 @@ minutes: AW
 
 
 **Actions**
-- AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo
+- AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo https://github.com/[ska-ch](https://github.com/ska-ch)
 
 
 ## 17/11/2026
