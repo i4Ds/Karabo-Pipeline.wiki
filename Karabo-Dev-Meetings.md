@@ -4,6 +4,16 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
+## 01/12/2026
+present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
+minutes: AW
+
+
+**Actions**
+- AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo
+
+
 ## 17/11/2026
 present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
