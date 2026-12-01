@@ -9,7 +9,9 @@ present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal 
 
 minutes: AW
 
-- AW: Status of PR #706? AW left some comments. Are they resolved and can we merge?
+- AW:
+   - Status of PR #706? AW left some comments. Are they resolved and can we merge?
+   - If you add a new package check if there is a conda version. Otherwise drop a note since we need to include it into the Karabo-Feedstock. 
 
 **Actions**
 - AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo https://github.com/ska-ch
