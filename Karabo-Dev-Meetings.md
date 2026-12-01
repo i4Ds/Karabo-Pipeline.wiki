@@ -5,13 +5,20 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 01/12/2026
-present: Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Massimo De Santis (MS), Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
 - AW:
-   - Status of PR #706? AW left some comments. Are they resolved and can we merge?
-   - If you add a new package check if there is a conda version. Otherwise drop a note since we need to include it into the Karabo-Feedstock. 
+   - Status of PR #706? AW left some comments. Are they resolved and can we merge? MS will look at AW's comment and resolve them.
+   - If you add a new package check if there is a conda version. Otherwise drop a note since we need to include it into the Karabo-Feedstock.
+
+- CB: 
+   - Latest PR includes only SKA telescopes.
+   - We procceed as suggested: (1) finish work based on old telescope model files, (2) update the models in new PR.
+   - VLB meeting was not as fruitful as expected. A lot of students attended, but there was no input from them.
+   - Will start working on noise injection model.
+
 
 **Actions**
 - AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo https://github.com/ska-ch
