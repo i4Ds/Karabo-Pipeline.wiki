@@ -5,7 +5,7 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 01/12/2026
-present: Massimo De Santis (MS), Rohini Joshi (RJ), Chris Finlay (CF), André Csillaghy (AC), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Massimo De Santis (MS), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
 minutes: AW
 
