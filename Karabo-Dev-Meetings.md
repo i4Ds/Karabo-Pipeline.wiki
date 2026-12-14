@@ -4,6 +4,20 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
+## 15/12/2026
+present: Massimo De Santis (MS), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
+minutes: AW
+
+- AW:
+   - Submitted an abstract to SKACH Days in Lausanne. Acceptance pending.
+
+
+**Actions**
+- AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo https://github.com/ska-ch
+
+
+
 ## 01/12/2026
 present: Massimo De Santis (MS), Cristobal Bordiu (CB), Andreas Wassmer (AW)
 
