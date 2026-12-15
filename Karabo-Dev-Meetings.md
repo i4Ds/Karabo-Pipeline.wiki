@@ -5,14 +5,18 @@ https://miro.com/app/board/uXjVICV_wqU=/?moveToWidget=3458764682148475002&cot=14
 Access to the board needs a password. Contact andreas.wassmer@fhnw.ch if you need it.
 
 ## 15/12/2026
-present: Massimo De Santis (MS), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Cristobal Bordiu (CB), Andreas Wassmer (AW)
+
 
 minutes: AW
 
 - AW:
    - Submitted an abstract to SKACH Days in Lausanne. Acceptance pending.
    - This repo and Karabo-Feedstock is transfered to the new url on **January 6, 2027**.
+   - Struggeling with the new release. Some problems with GitHub actions.
+   - Registration for SKA Data Challenge 4 is open. Need to establish Karabo as tool for this.
 
+- CB: PR is ready for merging. Will be merged in next release.
 
 **Actions**
 - AW: Transfer Karabo-Pipeline, Karabo-Feedstock repo over to SKA-CH repo https://github.com/ska-ch
@@ -20,7 +24,7 @@ minutes: AW
 
 
 ## 01/12/2026
-present: Massimo De Santis (MS), Cristobal Bordiu (CB), Andreas Wassmer (AW)
+present: Cristobal Bordiu (CB), Massimo De Santis (MS), Andreas Wassmer (AW)
 
 minutes: AW
 
