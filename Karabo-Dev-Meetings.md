@@ -11,6 +11,7 @@ minutes: AW
 
 - AW:
    - Submitted an abstract to SKACH Days in Lausanne. Acceptance pending.
+   - This repo and Karabo-Feedstock is transfered to the new url on **January 6, 2027**.
 
 
 **Actions**
